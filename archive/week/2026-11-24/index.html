@@ -64,7 +64,8 @@ tr:last-child td{border-bottom:0}
 footer{margin-top:56px;padding-top:20px;border-top:1px solid #E3E3DC;color:#9A9A93;font-size:12.5px}
 @media(max-width:760px){.boards{grid-template-columns:1fr}.sc{width:96px;letter-spacing:.5px}.pr small{display:none}
  h1{font-size:30px} .bn a{max-width:200px}}
-</style></head><body>
+.back{position:fixed;left:20px;bottom:20px;z-index:9;background:#1B1B1A;color:#fff;text-decoration:none;font-size:13px;padding:9px 16px;border-radius:999px;box-shadow:0 6px 18px rgba(0,0,0,.18)}
+.back:hover{background:#2E6B4F}</style></head><body>
 <div class="wrap">
 <div class="bar"></div>
 <header>
@@ -116,4 +117,5 @@ tabs.forEach(t=>t.onclick=()=>{
   });
 });
 </script>
+<a class="back" href="../../index.html">← 归档总览</a>
 </body></html>
