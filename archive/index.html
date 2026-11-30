@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>自动化任务归档</title>
+<meta name="description" content="庭旺户外家具自动化任务归档：选品采集、GitHub 雷达、日报 App 与周报">
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#FBFBF8;color:#1B1B1A;
+ font-family:"Microsoft YaHei","PingFang SC",-apple-system,Segoe UI,sans-serif;line-height:1.7}
+a{color:#2E6B4F}
+.bar{height:6px;background:#2E6B4F}
+.wrap{max-width:1000px;margin:0 auto;padding:0 24px 90px}
+header{padding:46px 0 22px;border-bottom:1px solid #E3E3DC;margin-bottom:34px}
+.kicker{font-size:12px;letter-spacing:2px;color:#9A9A93;text-transform:uppercase;margin-bottom:10px}
+h1{font-size:38px;margin:0 0 8px;letter-spacing:-.6px;line-height:1.25}
+.sub{color:#7C7C75;font-size:14.5px}
+nav{display:flex;gap:8px;flex-wrap:wrap;margin-top:20px}
+nav a{font-size:13px;text-decoration:none;color:#4A4A45;background:#EFEFE8;border-radius:999px;padding:6px 14px}
+nav a:hover{background:#E4E4DA;color:#1B1B1A}
+nav a.on{background:#1B1B1A;color:#fff}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(290px,1fr));gap:16px}
+.card{display:block;background:#fff;border:1px solid #E7E7E0;border-radius:14px;padding:20px 22px;text-decoration:none;color:inherit;transition:.15s}
+.card:hover{border-color:#2E6B4F;transform:translateY(-2px)}
+.card .no{font-size:12px;letter-spacing:1.5px;color:#B0B0A8}
+.card .tt{font-size:17px;font-weight:700;margin:6px 0 10px;line-height:1.45}
+.card .mt{font-size:12.5px;color:#7C7C75}
+.card .mt b{color:#2E6B4F;font-weight:600}
+.card .go{margin-top:12px;font-size:13px;color:#B25739}
+h2{font-size:22px;margin:48px 0 6px}
+h3{font-size:17px;margin:30px 0 4px}
+h4{font-size:15px;margin:22px 0 4px;color:#4A4A45}
+p{margin:10px 0}
+.lead{color:#7C7C75;font-size:14px;margin:0 0 16px}
+.tw{overflow-x:auto;margin:16px 0;border:1px solid #E7E7E0;border-radius:12px;background:#fff}
+table{border-collapse:collapse;width:100%;font-size:13.5px}
+th{text-align:left;background:#F5F5EF;color:#6E6E67;font-weight:600;padding:10px 12px;border-bottom:1px solid #E7E7E0;white-space:nowrap}
+td{padding:9px 12px;border-bottom:1px solid #F1F1EB;vertical-align:top}
+tr:last-child td{border-bottom:0}
+tbody tr:hover td{background:#FAFAF5}
+code{background:#F1F1EA;border-radius:4px;padding:1px 5px;font-size:12.5px;
+ font-family:Consolas,Monaco,monospace;color:#3A3A36}
+pre{background:#22221F;color:#E8E8E2;padding:16px 18px;border-radius:12px;overflow-x:auto;font-size:12.5px;line-height:1.6}
+pre code{background:none;color:inherit;padding:0}
+blockquote{margin:14px 0;padding:10px 16px;border-left:3px solid #D8D8CF;color:#6E6E67;background:#F7F7F2;border-radius:0 8px 8px 0}
+ul,ol{margin:10px 0;padding-left:22px}
+li{margin:5px 0}
+hr{border:0;border-top:1px solid #E9E9E2;margin:28px 0}
+footer{margin-top:60px;padding-top:18px;border-top:1px solid #E3E3DC;color:#9A9A93;font-size:12.5px}
+@media(max-width:640px){h1{font-size:28px}header{padding:32px 0 18px}}
+</style></head><body>
+<div class="bar"></div><div class="wrap">
+<header>
+<div class="kicker">庭旺 · 自动化任务归档</div>
+<h1>自动化任务归档</h1>
+<div class="sub">户外家具 · 凉亭 · 金属制品 ｜ 选品采集 / 行业情报 / 内容发布 / 系统维护</div>
+<nav><a href="index.html" class="on">总览</a><a href="01.html">椅类 Top10</a><a href="02.html">5 件套</a><a href="03.html">GitHub 雷达</a><a href="04.html">选品日报 App</a><a href="05.html">系统维护</a><a href="readme.html">变更台账</a></nav>
+</header>
+
+<p class="lead">5 个自动化任务的完整档案：调度、产出物、历史记录与踩坑，全部从本地 Markdown 编译。另有每周 GitHub 精选。</p>
+<div class="grid"><a class="card" href="01.html"><div class="no">01</div><div class="tt">亚马逊户外椅类Top10每日延续+图片抓取+审核推送</div><div class="mt"><b>ACTIVE</b> ｜ FREQ=DAILY;BYHOUR=9;BYMINUTE=0</div><div class="go">查看详情 →</div></a><a class="card" href="02.html"><div class="no">02</div><div class="tt">美国户外5件套沙发/椅组合·每日收集</div><div class="mt"><b>ACTIVE</b> ｜ FREQ=DAILY;BYHOUR=9;BYMINUTE=0</div><div class="go">查看详情 →</div></a><a class="card" href="03.html"><div class="no">03</div><div class="tt">GitHub 每日热门项目·户外家具+跨境电商选型雷达</div><div class="mt"><b>ACTIVE</b> ｜ FREQ=DAILY;BYHOUR=9;BYMINUTE=40</div><div class="go">查看详情 →</div></a><a class="card" href="04.html"><div class="no">04</div><div class="tt">户外家具选品日报 App·每日更新+推送</div><div class="mt"><b>ACTIVE</b> ｜ FREQ=DAILY;BYHOUR=9;BYMINUTE=30</div><div class="go">查看详情 →</div></a><a class="card" href="05.html"><div class="no">05</div><div class="tt">C盘深度清理·17:00 续跑（电脑卡顿后暂停）</div><div class="mt"><b>ACTIVE</b> ｜ 一次性</div><div class="go">查看详情 →</div></a></div>
+
+<h2>本周周报</h2>
+<p class="lead">2026-11-24 → 11-30，6 期日报 72 条精选去重 56 个项目，按产品开发 / 美工两个维度打星。</p>
+<div class="grid">
+<a class="card" href="week/2026-11-24/index.html">
+<div class="no">WEEK 48</div>
+<div class="tt">上周 GitHub 精选 · 户外家具 / 凉亭 / 金属制品</div>
+<div class="mt"><b>56</b> 个项目 ｜ 前五带功能描述</div>
+<div class="go">查看周报 →</div></a>
+<a class="card" href="week/index.html">
+<div class="no">ARCHIVE</div>
+<div class="tt">周报归档</div>
+<div class="mt">按周累积</div>
+<div class="go">全部周报 →</div></a>
+</div>
+
+<h2>自动化总览</h2>
+<div class="tw"><table><thead><tr><th>分类</th><th>名称</th><th>状态</th><th>调度</th><th>下次运行</th><th>工作目录</th><th>自动化ID</th></tr></thead><tbody><tr><td>01_选品采集与榜单</td><td>亚马逊户外椅类Top10每日延续+图片抓取+审核推送</td><td>ACTIVE</td><td>FREQ=DAILY;BYHOUR=9;BYMINUTE=0</td><td>2026-11-28 09:00</td><td>E:\WorkBuddy-AI\2026-08-25-12-11-47</td><td>automation-1787631768914</td></tr><tr><td>01_选品采集与榜单</td><td>美国户外5件套沙发/椅组合·每日收集</td><td>ACTIVE</td><td>FREQ=DAILY;BYHOUR=9;BYMINUTE=0</td><td>2026-11-28 09:00</td><td>E:\WorkBuddy-AI\2026-09-20-14-28-17</td><td>6c15202b-d279-4107-945b-ec489e464683</td></tr><tr><td>02_行业情报</td><td>GitHub 每日热门项目·户外家具+跨境电商选型雷达</td><td>ACTIVE</td><td>FREQ=DAILY;BYHOUR=9;BYMINUTE=40</td><td>2026-11-28 09:40</td><td>E:\WorkBuddy-AI\github-daily</td><td>4ba3b988-c249-43a2-903b-ecb37f083eb4</td></tr><tr><td>03_内容运营与发布</td><td>户外家具选品日报 App·每日更新+推送</td><td>ACTIVE</td><td>FREQ=DAILY;BYHOUR=9;BYMINUTE=30</td><td>2026-11-28 09:30</td><td>E:\WorkBuddy-AI\2026-08-25-12-11-47</td><td>66d5ceb8-b46d-4ca8-af3c-778d02504479</td></tr><tr><td>04_系统维护</td><td>C盘深度清理·17:00 续跑（电脑卡顿后暂停）</td><td>ACTIVE（无下次运行/暂停中）</td><td>一次性</td><td>—</td><td>C:\Users\Administrator\WorkBuddy AI\2026-08-22-08-56-49</td><td>ac3705eb-949e-4a57-883f-f41da3c64f83</td></tr></tbody></table></div>
+
+<footer>本地归档 D:\2026年SVT庭旺工作目录\自动化任务 · 由 Markdown 编译 · 更新于 2026-11-30</footer>
+</div></body></html>

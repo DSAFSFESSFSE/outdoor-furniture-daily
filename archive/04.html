@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>户外家具选品日报 App·每日更新+推送</title>
+<meta name="description" content="庭旺户外家具自动化任务归档：选品采集、GitHub 雷达、日报 App 与周报">
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#FBFBF8;color:#1B1B1A;
+ font-family:"Microsoft YaHei","PingFang SC",-apple-system,Segoe UI,sans-serif;line-height:1.7}
+a{color:#2E6B4F}
+.bar{height:6px;background:#2E6B4F}
+.wrap{max-width:1000px;margin:0 auto;padding:0 24px 90px}
+header{padding:46px 0 22px;border-bottom:1px solid #E3E3DC;margin-bottom:34px}
+.kicker{font-size:12px;letter-spacing:2px;color:#9A9A93;text-transform:uppercase;margin-bottom:10px}
+h1{font-size:38px;margin:0 0 8px;letter-spacing:-.6px;line-height:1.25}
+.sub{color:#7C7C75;font-size:14.5px}
+nav{display:flex;gap:8px;flex-wrap:wrap;margin-top:20px}
+nav a{font-size:13px;text-decoration:none;color:#4A4A45;background:#EFEFE8;border-radius:999px;padding:6px 14px}
+nav a:hover{background:#E4E4DA;color:#1B1B1A}
+nav a.on{background:#1B1B1A;color:#fff}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(290px,1fr));gap:16px}
+.card{display:block;background:#fff;border:1px solid #E7E7E0;border-radius:14px;padding:20px 22px;text-decoration:none;color:inherit;transition:.15s}
+.card:hover{border-color:#2E6B4F;transform:translateY(-2px)}
+.card .no{font-size:12px;letter-spacing:1.5px;color:#B0B0A8}
+.card .tt{font-size:17px;font-weight:700;margin:6px 0 10px;line-height:1.45}
+.card .mt{font-size:12.5px;color:#7C7C75}
+.card .mt b{color:#2E6B4F;font-weight:600}
+.card .go{margin-top:12px;font-size:13px;color:#B25739}
+h2{font-size:22px;margin:48px 0 6px}
+h3{font-size:17px;margin:30px 0 4px}
+h4{font-size:15px;margin:22px 0 4px;color:#4A4A45}
+p{margin:10px 0}
+.lead{color:#7C7C75;font-size:14px;margin:0 0 16px}
+.tw{overflow-x:auto;margin:16px 0;border:1px solid #E7E7E0;border-radius:12px;background:#fff}
+table{border-collapse:collapse;width:100%;font-size:13.5px}
+th{text-align:left;background:#F5F5EF;color:#6E6E67;font-weight:600;padding:10px 12px;border-bottom:1px solid #E7E7E0;white-space:nowrap}
+td{padding:9px 12px;border-bottom:1px solid #F1F1EB;vertical-align:top}
+tr:last-child td{border-bottom:0}
+tbody tr:hover td{background:#FAFAF5}
+code{background:#F1F1EA;border-radius:4px;padding:1px 5px;font-size:12.5px;
+ font-family:Consolas,Monaco,monospace;color:#3A3A36}
+pre{background:#22221F;color:#E8E8E2;padding:16px 18px;border-radius:12px;overflow-x:auto;font-size:12.5px;line-height:1.6}
+pre code{background:none;color:inherit;padding:0}
+blockquote{margin:14px 0;padding:10px 16px;border-left:3px solid #D8D8CF;color:#6E6E67;background:#F7F7F2;border-radius:0 8px 8px 0}
+ul,ol{margin:10px 0;padding-left:22px}
+li{margin:5px 0}
+hr{border:0;border-top:1px solid #E9E9E2;margin:28px 0}
+footer{margin-top:60px;padding-top:18px;border-top:1px solid #E3E3DC;color:#9A9A93;font-size:12.5px}
+@media(max-width:640px){h1{font-size:28px}header{padding:32px 0 18px}}
+</style></head><body>
+<div class="bar"></div><div class="wrap">
+<header>
+<div class="kicker">庭旺 · 自动化任务归档</div>
+<h1>户外家具选品日报 App·每日更新+推送</h1>
+<div class="sub">03_内容运营与发布 ｜ 状态 ACTIVE ｜ 调度 FREQ=DAILY;BYHOUR=9;BYMINUTE=30</div>
+<nav><a href="index.html">总览</a><a href="01.html">椅类 Top10</a><a href="02.html">5 件套</a><a href="03.html">GitHub 雷达</a><a href="04.html" class="on">选品日报 App</a><a href="05.html">系统维护</a><a href="readme.html">变更台账</a></nav>
+</header>
+<h1>户外家具选品日报 App·每日更新+推送</h1>
+<div class="tw"><table><thead><tr><th>项</th><th>内容</th></tr></thead><tbody><tr><td>分类</td><td>03_内容运营与发布</td></tr><tr><td>自动化 ID</td><td><code>66d5ceb8-b46d-4ca8-af3c-778d02504479</code></td></tr><tr><td>状态</td><td>ACTIVE</td></tr><tr><td>调度</td><td>FREQ=DAILY;BYHOUR=9;BYMINUTE=30</td></tr><tr><td>下次运行</td><td>2026-11-07 09:30</td></tr><tr><td>模型</td><td>deepseek-v4.1-flash</td></tr><tr><td>工作目录</td><td><code>E:\WorkBuddy-AI\2026-08-25-12-11-47</code></td></tr><tr><td>飞书连接器</td><td>[&quot;feishu&quot;]</td></tr></tbody></table></div>
+<p><strong>职责</strong>：读取当日 records → 构建静态 App → 发布 + 推送</p>
+<p><strong>2026-11-05 状态：已恢复每日发布（GitHub Pages）</strong></p>
+<ul><li>线上站点：<code>https://dsafsfessfse.github.io/outdoor-furniture-daily/</code>（仓库 <code>DSAFSFESSFSE/outdoor-furniture-daily</code>，public）</li><li>当前数据：32 天 / 320 款，首条日期 2026-11-05，Pages 构建状态 built</li><li>发布方式：<code>publish_app_github.ps1</code>（建仓/提交/推送/开 Pages），token 由 <code>github-token.ps1</code> 从 Windows 凭据管理器读取（target <code>GitHub - https://api.github.com/DSAFSFESSFSE</code>），不落盘、不写 git config</li><li>替代原因：本机没有 WorkBuddy 的 <code>workbuddy_sites_deploy</code> CLI，原 agentos 链接（<code>00b2...agentos-app.run</code>）停在 10-23 且无法再发布</li><li>11-05 推送：<code>notify_app.py --date 2026-11-05</code> 已发（message_id <code>om_x100b6189bfe358bcce16f9549cce454</code>，1606 字符）；<code>share_recipients.json</code> 的 <code>appUrl</code> 已同步改为 GitHub Pages 地址</li></ul>
+<p><strong>2026-11-06 状态</strong></p>
+<ul><li>线上数据：33 天 / 330 款，首条 <code>2026-11-06</code>，GitHub Pages 构建正常</li><li>已补 <code>DAYS</code> 与 <code>FILTER_NOTES</code>，由 <code>records_2026-11-06.json</code> 生成 <code>img_urls_2026-11-06.json</code></li><li>推送：<code>notify_app.py --date 2026-11-06</code> 成功（message_id <code>om_x100b61e6db842cb0ceb2a14634a8af6</code>，1578 字符）</li><li>发布脚本修复：<code>publish_app_github.ps1</code> 的 <code>Invoke-Api</code> 内部 <code>$args</code> 与 PowerShell 自动变量冲突，改名 <code>$curlArgs</code> 后恢复；仍然全部走 <code>curl.exe</code></li></ul>
+<p><strong>注意</strong>：推送正文须 &lt;3000 字符；消息里不能出现 <code>E:\</code> 本地路径；当日已推送过要先查 memory 防重复。</p>
+<h2>执行步骤（自动化 prompt 原文）</h2>
+<pre><code>维护并推送「户外家具选品日报」线上应用（工作目录 E:\WorkBuddy-AI\2026-08-25-12-11-47）。
+
+背景：每日 09:00 的「亚马逊户外椅类Top10每日延续+图片抓取+审核推送」自动化会在该目录产出当日的 records_&lt;YYYY-MM-DD&gt;.json 与 img_urls_&lt;YYYY-MM-DD&gt;.json。本任务负责把新数据同步到线上 App 并推送给相关同事。
+
+用户已明确授权：每天把最新数据同步发布到线上应用（会覆盖线上现有内容），无需再次询问。
+
+执行步骤：
+1. 取今天日期 D（`date +&#x27;%-Y.%-m.%-d&#x27;` 得形如 2026.10.8 的展示格式，`date +&#x27;%Y-%m-%d&#x27;` 得 2026-10-08）。
+2. 检查工作目录是否存在 records_&lt;YYYY-MM-DD&gt;.json。若不存在（当日抓取任务未跑或失败），**跳过发布**，只发一条简短说明消息给叶俊琦，不要用旧数据顶替。
+3. 若存在：把该日期加入 build_app.py 顶部 DAYS 列表（若无则加，格式 `(&quot;&lt;日期&gt;&quot;, &quot;records_&lt;日期&gt;.json&quot;, &quot;img_urls_&lt;日期&gt;.json&quot;)`，保持按日期升序），并在 FILTER_NOTES 里补一句当日过滤口径（可从当日 review_*.md 或自动化 memory 中提取）。然后运行：
+   `%USERPROFILE%\.workbuddy-ai\binaries\python\versions\3.13.12\python.exe build_app.py`
+   确认 app\data.json 与 app\data.js 均已更新且包含当日数据。
+   若当日没有 `img_urls_&lt;日期&gt;.json`，可由 `records_&lt;日期&gt;.json` 的 `images` 字段按记录顺序生成（`{asin: [url1, url2]}`），否则 build 会把图片清空。
+4. 发布 App 目录到 GitHub Pages（替代已缺失的 workbuddy_sites_deploy）：
+   `powershell -NoProfile -ExecutionPolicy Bypass -File %USERPROFILE%\.workbuddy-ai\binaries\publish_app_github.ps1 -Message &quot;每日更新 &lt;YYYY-MM-DD&gt;&quot;`
+   脚本会自动建 public 仓库 outdoor-furniture-daily、提交 `app` 目录、推送 main 并开启 Pages；token 从凭据管理器读取，不要写进命令或 .git/config。
+   等 30–60 秒后 GET `https://dsafsfessfse.github.io/outdoor-furniture-daily/data.js`，确认首条 `&quot;date&quot;` 等于当日再继续。
+5. 运行 `%USERPROFILE%\.workbuddy-ai\binaries\python\versions\3.13.12\python.exe notify_app.py --date &lt;YYYY-MM-DD&gt;`，用飞书 bot 身份把「线上链接 + 当日 Top10 摘要」发给 share_recipients.json 里的联系人。该脚本会跳过 open_id 为空的联系人，属正常情况，在汇报中说明即可。
+6. 汇报：今日数据日期、发布是否成功、分享链接、各联系人发送结果（成功/跳过/失败及原因）。
+
+硬性约束（踩过的坑，不要重犯）：
+- lark-cli 必须用完整路径 %USERPROFILE%\.workbuddy-ai\binaries\lark-cli\lark-cli.exe；发消息只能 `--as bot`，`--as user` 会报 not supported。
+- 飞书账号云空间额度已 100% 占满，任何附件上传都会失败，一律只发直链，不要尝试上传附件。
+- 推送消息正文必须压在 3000 字符以内，且不要出现 E:\ 这类本地路径。
+- 不要重复发送：若当日已推送过，先读 E:\WorkBuddy-AI\2026-08-25-12-11-47\.workbuddy-ai\memory\automations\ 下本自动化的 memory.md 确认，避免重复骚扰。
+- 不要往 p2p 自聊群发消息。</code></pre>
+<h2>最近 5 次运行记录</h2>
+<div class="tw"><table><thead><tr><th>触发时间</th><th>结果</th><th>失败码</th><th>备注</th></tr></thead><tbody><tr><td>2026-11-30 09:07（手工）</td><td>成功</td><td>—</td><td>GitHub Pages 发布 51 天 / 510 款，首条 2026-11-30（11-29 未跑，无该日数据）；commit <code>b1687f8a</code>；消息 <code>om_x100b7ff8886eb88ccf580f5baa6ac15</code></td></tr><tr><td>2026-11-30 09:07（手工）</td><td>成功</td><td>—</td><td>GitHub Pages 发布 51 天 / 510 款，首条 2026-11-30（11-29 未跑，无该日数据）；commit <code>b1687f8a</code>；消息 <code>om_x100b7ff8886eb88ccf580f5baa6ac15</code></td></tr><tr><td>2026-11-27 09:13（手工）</td><td>成功</td><td>—</td><td>GitHub Pages 发布 49 天 / 490 款，首条 2026-11-27；继续走 Git Data API（commit <code>5634fcf1</code>）；消息 <code>om_x100b7fb9dce300a8dfcb89ad295803c</code></td></tr><tr><td>2026-11-26 09:23（手工）</td><td>成功</td><td>—</td><td>GitHub Pages 发布 48 天 / 480 款，首条 2026-11-26；继续走 Git Data API（commit <code>741da592</code>）；消息 <code>om_x100b7f4ced37cca8c32c4b185d7bc70</code></td></tr><tr><td>2026-11-25 09:00（手工）</td><td>成功</td><td>—</td><td>GitHub Pages 发布 47 天 / 470 款，首条 2026-11-25；继续走 Git Data API（commit <code>691d3fe4</code>）；消息 <code>om_x100b7f5776466108c30d2e30bd35a47</code></td></tr></tbody></table></div>
+<footer>本地归档 D:\2026年SVT庭旺工作目录\自动化任务 · 由 Markdown 编译 · 更新于 2026-11-30</footer>
+</div></body></html>

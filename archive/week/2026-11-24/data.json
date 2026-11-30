@@ -1,0 +1,690 @@
+[
+ {
+  "name": "ahujasid/mcp-for-blender",
+  "stars": 36308,
+  "cat": "3d_model",
+  "days": [
+   "2026-11-30"
+  ],
+  "count": 1,
+  "group": "C",
+  "p": 4,
+  "a": 4
+ },
+ {
+  "name": "earthtojake/text-to-cad",
+  "stars": 27807,
+  "cat": "3d_model",
+  "days": [
+   "2026-11-27",
+   "2026-11-28",
+   "2026-11-30"
+  ],
+  "count": 3,
+  "group": "C",
+  "p": 4,
+  "a": 2
+ },
+ {
+  "name": "lemomo-ai/lemo-opuscar",
+  "stars": 22846,
+  "cat": "3d_render",
+  "days": [
+   "2026-11-25"
+  ],
+  "count": 1,
+  "group": "D",
+  "p": 2,
+  "a": 4
+ },
+ {
+  "name": "img2threejs/img2threejs",
+  "stars": 22123,
+  "cat": "3d_render",
+  "days": [
+   "2026-11-25",
+   "2026-11-27",
+   "2026-11-30"
+  ],
+  "count": 3,
+  "group": "A",
+  "p": 4,
+  "a": 5
+ },
+ {
+  "name": "tangency-labs/solidcraft",
+  "stars": 19147,
+  "cat": "3d_model",
+  "days": [
+   "2026-11-27",
+   "2026-11-28",
+   "2026-11-30"
+  ],
+  "count": 3,
+  "group": "C",
+  "p": 5,
+  "a": 2
+ },
+ {
+  "name": "yihui-dev/awesome-opus5-5-videos",
+  "stars": 16812,
+  "cat": "design",
+  "days": [
+   "2026-11-24"
+  ],
+  "count": 1,
+  "group": "D",
+  "p": 1,
+  "a": 3
+ },
+ {
+  "name": "kaankiziltug/logo-design-skill",
+  "stars": 8101,
+  "cat": "design",
+  "days": [
+   "2026-11-25",
+   "2026-11-30"
+  ],
+  "count": 2,
+  "group": "D",
+  "p": 2,
+  "a": 5
+ },
+ {
+  "name": "sivan/heti",
+  "stars": 6763,
+  "cat": "design",
+  "days": [
+   "2026-11-26"
+  ],
+  "count": 1,
+  "group": "D",
+  "p": 1,
+  "a": 3
+ },
+ {
+  "name": "yanliudesign/mono-color-skill",
+  "stars": 3759,
+  "cat": "design",
+  "days": [
+   "2026-11-25",
+   "2026-11-27"
+  ],
+  "count": 2,
+  "group": "D",
+  "p": 2,
+  "a": 5
+ },
+ {
+  "name": "flyfish-dev/file-viewer",
+  "stars": 3126,
+  "cat": "3d_model",
+  "days": [
+   "2026-11-26"
+  ],
+  "count": 1,
+  "group": "C",
+  "p": 3,
+  "a": 2
+ },
+ {
+  "name": "wzyn20051216/solidworks-automation-skill",
+  "stars": 2832,
+  "cat": "3d_model",
+  "days": [
+   "2026-11-25",
+   "2026-11-27"
+  ],
+  "count": 2,
+  "group": "C",
+  "p": 5,
+  "a": 1
+ },
+ {
+  "name": "Sandflow-ai/sand3d",
+  "stars": 2396,
+  "cat": "3d_model",
+  "days": [
+   "2026-11-24"
+  ],
+  "count": 1,
+  "group": "C",
+  "p": 3,
+  "a": 3
+ },
+ {
+  "name": "alexgreensh/anidoodle",
+  "stars": 2306,
+  "cat": "design",
+  "days": [
+   "2026-11-30"
+  ],
+  "count": 1,
+  "group": "D",
+  "p": 2,
+  "a": 4
+ },
+ {
+  "name": "HRuiCcc/RuiC-PoseAtlas",
+  "stars": 2018,
+  "cat": "3d_model",
+  "days": [
+   "2026-11-24"
+  ],
+  "count": 1,
+  "group": "A",
+  "p": 1,
+  "a": 2
+ },
+ {
+  "name": "feichanggege/ecommerce-visual-copywriting-skill",
+  "stars": 1554,
+  "cat": "ai_content",
+  "days": [
+   "2026-11-24"
+  ],
+  "count": 1,
+  "group": "E",
+  "p": 3,
+  "a": 4
+ },
+ {
+  "name": "heqiangdiao-wq/AI-Cross-Border-Ecommerce-Agent-Toolkit",
+  "stars": 1512,
+  "cat": "dtc",
+  "days": [
+   "2026-11-24"
+  ],
+  "count": 1,
+  "group": "E",
+  "p": 3,
+  "a": 3
+ },
+ {
+  "name": "halcyon-video/halcyon-video",
+  "stars": 1008,
+  "cat": "3d_render",
+  "days": [
+   "2026-11-24"
+  ],
+  "count": 1,
+  "group": "A",
+  "p": 1,
+  "a": 3
+ },
+ {
+  "name": "ZimengXiong/PancakeSlicer",
+  "stars": 998,
+  "cat": "3d_model",
+  "days": [
+   "2026-11-28"
+  ],
+  "count": 1,
+  "group": "C",
+  "p": 4,
+  "a": 1
+ },
+ {
+  "name": "0xProbabillity/house-control",
+  "stars": 980,
+  "cat": "3d_model",
+  "days": [
+   "2026-11-26"
+  ],
+  "count": 1,
+  "group": "A",
+  "p": 2,
+  "a": 2
+ },
+ {
+  "name": "ZyFou/ProceduralTerrains",
+  "stars": 747,
+  "cat": "3d_render",
+  "days": [
+   "2026-11-25"
+  ],
+  "count": 1,
+  "group": "A",
+  "p": 2,
+  "a": 4
+ },
+ {
+  "name": "mir-ashiq/canvix",
+  "stars": 747,
+  "cat": "design",
+  "days": [
+   "2026-11-26",
+   "2026-11-27"
+  ],
+  "count": 2,
+  "group": "D",
+  "p": 2,
+  "a": 5
+ },
+ {
+  "name": "sceneview/sceneform-android",
+  "stars": 671,
+  "cat": "3d_render",
+  "days": [
+   "2026-11-24"
+  ],
+  "count": 1,
+  "group": "A",
+  "p": 2,
+  "a": 3
+ },
+ {
+  "name": "Rhoban/onshape-to-robot",
+  "stars": 652,
+  "cat": "3d_model",
+  "days": [
+   "2026-11-28",
+   "2026-11-30"
+  ],
+  "count": 2,
+  "group": "B",
+  "p": 5,
+  "a": 1
+ },
+ {
+  "name": "Moh4696/inkworks-skill",
+  "stars": 646,
+  "cat": "3d_render",
+  "days": [
+   "2026-11-26",
+   "2026-11-30"
+  ],
+  "count": 2,
+  "group": "A",
+  "p": 4,
+  "a": 4
+ },
+ {
+  "name": "deadsy/sdfx",
+  "stars": 633,
+  "cat": "3d_model",
+  "days": [
+   "2026-11-25"
+  ],
+  "count": 1,
+  "group": "B",
+  "p": 3,
+  "a": 2
+ },
+ {
+  "name": "justoneapi/data-api",
+  "stars": 609,
+  "cat": "amazon",
+  "days": [
+   "2026-11-26"
+  ],
+  "count": 1,
+  "group": "E",
+  "p": 3,
+  "a": 1
+ },
+ {
+  "name": "nvpro-samples/vk_gaussian_splatting",
+  "stars": 521,
+  "cat": "3d_render",
+  "days": [
+   "2026-11-27"
+  ],
+  "count": 1,
+  "group": "A",
+  "p": 3,
+  "a": 4
+ },
+ {
+  "name": "mintdotgg/mint-playground",
+  "stars": 487,
+  "cat": "3d_render",
+  "days": [
+   "2026-11-25"
+  ],
+  "count": 1,
+  "group": "A",
+  "p": 2,
+  "a": 3
+ },
+ {
+  "name": "sirioberati/ai-filmmaking-camera-control-seedance-2-5",
+  "stars": 441,
+  "cat": "3d_render",
+  "days": [
+   "2026-11-26"
+  ],
+  "count": 1,
+  "group": "D",
+  "p": 2,
+  "a": 4
+ },
+ {
+  "name": "MooreThreads/LiteGS",
+  "stars": 435,
+  "cat": "3d_render",
+  "days": [
+   "2026-11-24"
+  ],
+  "count": 1,
+  "group": "A",
+  "p": 3,
+  "a": 4
+ },
+ {
+  "name": "gokayfem/reference-to-game",
+  "stars": 387,
+  "cat": "3d_render",
+  "days": [
+   "2026-11-24"
+  ],
+  "count": 1,
+  "group": "A",
+  "p": 2,
+  "a": 3
+ },
+ {
+  "name": "ilscipio/scipio-erp",
+  "stars": 371,
+  "cat": "dtc",
+  "days": [
+   "2026-11-24"
+  ],
+  "count": 1,
+  "group": "E",
+  "p": 4,
+  "a": 1
+ },
+ {
+  "name": "omkarcloud/amazon-scraper",
+  "stars": 275,
+  "cat": "amazon",
+  "days": [
+   "2026-11-24"
+  ],
+  "count": 1,
+  "group": "E",
+  "p": 4,
+  "a": 1
+ },
+ {
+  "name": "jasonsutter87/sketchcraft",
+  "stars": 220,
+  "cat": "3d_model",
+  "days": [
+   "2026-11-26"
+  ],
+  "count": 1,
+  "group": "C",
+  "p": 3,
+  "a": 3
+ },
+ {
+  "name": "SenpaiSpide664/ai-visual-prompt-cookbook",
+  "stars": 208,
+  "cat": "design",
+  "days": [
+   "2026-11-30"
+  ],
+  "count": 1,
+  "group": "D",
+  "p": 3,
+  "a": 4
+ },
+ {
+  "name": "gotoeasy/gsbox",
+  "stars": 197,
+  "cat": "3d_render",
+  "days": [
+   "2026-11-30"
+  ],
+  "count": 1,
+  "group": "A",
+  "p": 3,
+  "a": 3
+ },
+ {
+  "name": "Aaryan1524/Visualize",
+  "stars": 178,
+  "cat": "3d_render",
+  "days": [
+   "2026-11-28"
+  ],
+  "count": 1,
+  "group": "D",
+  "p": 3,
+  "a": 4
+ },
+ {
+  "name": "eblanshey/HistoryWorkbench",
+  "stars": 170,
+  "cat": "3d_model",
+  "days": [
+   "2026-11-25"
+  ],
+  "count": 1,
+  "group": "C",
+  "p": 1,
+  "a": 2
+ },
+ {
+  "name": "sthamann/awesome-agentic-commerce",
+  "stars": 132,
+  "cat": "ai_content",
+  "days": [
+   "2026-11-26"
+  ],
+  "count": 1,
+  "group": "E",
+  "p": 2,
+  "a": 1
+ },
+ {
+  "name": "ndgigliotti/shopify-spy",
+  "stars": 130,
+  "cat": "dtc",
+  "days": [
+   "2026-11-26"
+  ],
+  "count": 1,
+  "group": "E",
+  "p": 3,
+  "a": 1
+ },
+ {
+  "name": "shizaishiwo323/scroll-remote",
+  "stars": 126,
+  "cat": "3d_render",
+  "days": [
+   "2026-11-28"
+  ],
+  "count": 1,
+  "group": "A",
+  "p": 2,
+  "a": 3
+ },
+ {
+  "name": "pzfreo/quiddity",
+  "stars": 123,
+  "cat": "3d_model",
+  "days": [
+   "2026-11-25",
+   "2026-11-27",
+   "2026-11-30"
+  ],
+  "count": 3,
+  "group": "B",
+  "p": 5,
+  "a": 1
+ },
+ {
+  "name": "tuhinpal/amazon-api",
+  "stars": 120,
+  "cat": "amazon",
+  "days": [
+   "2026-11-24"
+  ],
+  "count": 1,
+  "group": "E",
+  "p": 4,
+  "a": 1
+ },
+ {
+  "name": "shaypatrick04/lightroom-classic-banolin-photo-workflow",
+  "stars": 118,
+  "cat": "design",
+  "days": [
+   "2026-11-28"
+  ],
+  "count": 1,
+  "group": "D",
+  "p": 3,
+  "a": 5
+ },
+ {
+  "name": "azzeddinemaadane3-eng/after-effects-nodemar-motion-design",
+  "stars": 118,
+  "cat": "3d_render",
+  "days": [
+   "2026-11-28"
+  ],
+  "count": 1,
+  "group": "D",
+  "p": 2,
+  "a": 5
+ },
+ {
+  "name": "huangserva/manhattan-free-roam",
+  "stars": 116,
+  "cat": "3d_render",
+  "days": [
+   "2026-11-28"
+  ],
+  "count": 1,
+  "group": "A",
+  "p": 2,
+  "a": 4
+ },
+ {
+  "name": "pzfreo/draftwright-python",
+  "stars": 105,
+  "cat": "3d_model",
+  "days": [
+   "2026-11-25"
+  ],
+  "count": 1,
+  "group": "B",
+  "p": 5,
+  "a": 1
+ },
+ {
+  "name": "Students-of-Local/smoothstone",
+  "stars": 83,
+  "cat": "3d_model",
+  "days": [
+   "2026-11-26"
+  ],
+  "count": 1,
+  "group": "C",
+  "p": 3,
+  "a": 3
+ },
+ {
+  "name": "webkubor/logo-brand-designer",
+  "stars": 67,
+  "cat": "design",
+  "days": [
+   "2026-11-27"
+  ],
+  "count": 1,
+  "group": "D",
+  "p": 2,
+  "a": 5
+ },
+ {
+  "name": "zstvns/design-skills",
+  "stars": 63,
+  "cat": "ai_content",
+  "days": [
+   "2026-11-28"
+  ],
+  "count": 1,
+  "group": "D",
+  "p": 2,
+  "a": 4
+ },
+ {
+  "name": "Leonxlnx/walking-block",
+  "stars": 59,
+  "cat": "3d_render",
+  "days": [
+   "2026-11-27"
+  ],
+  "count": 1,
+  "group": "A",
+  "p": 2,
+  "a": 4
+ },
+ {
+  "name": "pzfreo/specify-pmi",
+  "stars": 59,
+  "cat": "3d_model",
+  "days": [
+   "2026-11-28"
+  ],
+  "count": 1,
+  "group": "B",
+  "p": 5,
+  "a": 1
+ },
+ {
+  "name": "pzfreo/specify-core",
+  "stars": 57,
+  "cat": "3d_model",
+  "days": [
+   "2026-11-27"
+  ],
+  "count": 1,
+  "group": "B",
+  "p": 5,
+  "a": 1
+ },
+ {
+  "name": "niyamax/maker-faire-kochi-poster-studio",
+  "stars": 56,
+  "cat": "design",
+  "days": [
+   "2026-11-26"
+  ],
+  "count": 1,
+  "group": "D",
+  "p": 2,
+  "a": 4
+ },
+ {
+  "name": "pzfreo/draftwright",
+  "stars": 53,
+  "cat": "3d_model",
+  "days": [
+   "2026-11-27",
+   "2026-11-28",
+   "2026-11-30"
+  ],
+  "count": 3,
+  "group": "B",
+  "p": 5,
+  "a": 1
+ },
+ {
+  "name": "angel291592/caddiff",
+  "stars": 46,
+  "cat": "3d_model",
+  "days": [
+   "2026-11-25"
+  ],
+  "count": 1,
+  "group": "B",
+  "p": 4,
+  "a": 1
+ }
+]
