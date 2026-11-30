@@ -1,7 +1,7 @@
 <!doctype html>
 <html lang="zh-CN"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>自动化任务归档</title>
+<title>庭旺 · 户外家具选品</title>
 <meta name="description" content="庭旺户外家具自动化任务归档：选品采集、GitHub 雷达、日报 App 与周报">
 <style>
 *{box-sizing:border-box}
@@ -19,6 +19,12 @@ nav a{font-size:13px;text-decoration:none;color:#4A4A45;background:#EFEFE8;borde
 nav a:hover{background:#E4E4DA;color:#1B1B1A}
 nav a.on{background:#1B1B1A;color:#fff}
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(290px,1fr));gap:16px}
+.grid2{grid-template-columns:repeat(auto-fit,minmax(330px,1fr));gap:18px;margin-top:8px}
+.big{padding:30px 30px 26px}
+.big .no{font-size:12px}
+.big .tt{font-size:23px;margin:10px 0 14px}
+.big .mt{font-size:14px;line-height:1.75}
+.big .go{margin-top:20px;font-size:14px;font-weight:600}
 .card{display:block;background:#fff;border:1px solid #E7E7E0;border-radius:14px;padding:20px 22px;text-decoration:none;color:inherit;transition:.15s}
 .card:hover{border-color:#2E6B4F;transform:translateY(-2px)}
 .card .no{font-size:12px;letter-spacing:1.5px;color:#B0B0A8}
@@ -51,26 +57,27 @@ footer{margin-top:60px;padding-top:18px;border-top:1px solid #E3E3DC;color:#9A9A
 <div class="bar"></div><div class="wrap">
 <header>
 <div class="kicker">庭旺 · 自动化任务归档</div>
-<h1>自动化任务归档</h1>
-<div class="sub">户外家具 · 凉亭 · 金属制品 ｜ 选品采集 / 行业情报 / 内容发布 / GitHub 周报</div>
-<nav><a href="index.html" class="on">总览</a><a href="01.html">椅类 Top10</a><a href="02.html">5 件套</a><a href="03.html">GitHub 雷达</a><a href="04.html">选品日报 App</a><a href="week/2026-11-24/index.html">GitHub 周报</a><a href="readme.html">变更台账</a></nav>
+<h1>庭旺 · 户外家具选品</h1>
+<div class="sub">户外家具 · 凉亭 · 金属制品 ｜ 选品日报 App 与 GitHub 周报</div>
+<nav><a href="index.html" class="on">总览</a><a href="week/2026-11-24/index.html">GitHub 周报</a><a href="readme.html">变更台账</a></nav>
 </header>
 
-<p class="lead">4 个自动化任务的完整档案：调度、产出物、历史记录与踩坑，全部从本地 Markdown 编译。另附上周 GitHub 精选周报。</p>
-<div class="grid"><a class="card" href="01.html"><div class="no">01</div><div class="tt">亚马逊户外椅类Top10每日延续+图片抓取+审核推送</div><div class="mt"><b>ACTIVE</b> ｜ 每日 09:00</div><div class="go">查看详情 →</div></a><a class="card" href="02.html"><div class="no">02</div><div class="tt">美国户外5件套沙发/椅组合·每日收集</div><div class="mt"><b>ACTIVE</b> ｜ 每日 09:00</div><div class="go">查看详情 →</div></a><a class="card" href="03.html"><div class="no">03</div><div class="tt">GitHub 每日热门项目·户外家具+跨境电商选型雷达</div><div class="mt"><b>ACTIVE</b> ｜ 每日 09:40</div><div class="go">查看详情 →</div></a><a class="card" href="04.html"><div class="no">04</div><div class="tt">户外家具选品日报 App·每日更新+推送</div><div class="mt"><b>ACTIVE</b> ｜ 每日 09:30</div><div class="go">查看详情 →</div></a></div>
+<p class="lead">两个入口：每天更新的选品日报 App，和每周一份的 GitHub 精选周报。</p>
+<div class="grid grid2">
 
-<h2>GitHub 周报</h2>
-<p class="lead">2026-11-24 → 11-30，6 期日报 72 条精选去重 56 个项目，按产品开发 / 美工两个维度打星，前五带功能说明。</p>
-<div class="grid">
-<a class="card" href="week/2026-11-24/index.html">
-<div class="no">WEEK 48</div>
-<div class="tt">上周 GitHub 精选 · 户外家具 / 凉亭 / 金属制品</div>
-<div class="mt"><b>56</b> 个项目 ｜ 双榜 TOP 10 ｜ 前五带功能描述</div>
+<a class="card big" href="https://dsafsfessfse.github.io/outdoor-furniture-daily/">
+<div class="no">APP · 每日更新</div>
+<div class="tt">户外家具选品日报</div>
+<div class="mt">亚马逊户外家具与凉亭榜单，每日自动采集，含产品图、价格与卖点。<br>累计 <b>51 天</b> / <b>510 款</b></div>
+<div class="go">打开 App →</div></a>
+
+<a class="card big" href="week/2026-11-24/index.html">
+<div class="no">WEEK 48 · 2026-11-24 → 11-30</div>
+<div class="tt">GitHub 每周精选</div>
+<div class="mt">6 期日报 72 条精选，去重后 <b>56 个</b> 项目，按产品开发 / 美工两个维度打星，前五带功能说明</div>
 <div class="go">查看周报 →</div></a>
-</div>
 
-<h2>自动化总览</h2>
-<div class="tw"><table><thead><tr><th>分类</th><th>名称</th><th>状态</th><th>调度</th><th>下次运行</th><th>工作目录</th><th>自动化ID</th></tr></thead><tbody><tr><td>01_选品采集与榜单</td><td>亚马逊户外椅类Top10每日延续+图片抓取+审核推送</td><td>ACTIVE</td><td>每日 09:00</td><td>2026-11-28 09:00</td><td>E:\WorkBuddy-AI\2026-08-25-12-11-47</td><td>automation-1787631768914</td></tr><tr><td>01_选品采集与榜单</td><td>美国户外5件套沙发/椅组合·每日收集</td><td>ACTIVE</td><td>每日 09:00</td><td>2026-11-28 09:00</td><td>E:\WorkBuddy-AI\2026-09-20-14-28-17</td><td>6c15202b-d279-4107-945b-ec489e464683</td></tr><tr><td>02_行业情报</td><td>GitHub 每日热门项目·户外家具+跨境电商选型雷达</td><td>ACTIVE</td><td>每日 09:40</td><td>2026-11-28 09:40</td><td>E:\WorkBuddy-AI\github-daily</td><td>4ba3b988-c249-43a2-903b-ecb37f083eb4</td></tr><tr><td>03_内容运营与发布</td><td>户外家具选品日报 App·每日更新+推送</td><td>ACTIVE</td><td>每日 09:30</td><td>2026-11-28 09:30</td><td>E:\WorkBuddy-AI\2026-08-25-12-11-47</td><td>66d5ceb8-b46d-4ca8-af3c-778d02504479</td></tr></tbody></table></div>
+</div>
 
 <footer>本地归档 D:\2026年SVT庭旺工作目录\自动化任务 · 由 Markdown 编译 · 更新于 2026-11-30</footer>
 </div></body></html>
