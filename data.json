@@ -1,7 +1,167 @@
 {
- "generatedAt": "2026-11-28",
- "latest": "2026-11-28",
+ "generatedAt": "2026-11-30",
+ "latest": "2026-11-30",
  "days": [
+  {
+   "date": "2026-11-30",
+   "items": [
+    {
+     "text": "【椅子】SERWALL HDPE 旋转吧椅 2 件（海军蓝） 板条靠背 + 360° 旋转 + 脚踏圈，吧台高度，海边度假感，HDPE 免上漆",
+     "price": "$199.99",
+     "link": "",
+     "asin": "B0HHHJD9WF",
+     "cat": "椅子",
+     "brand": "SERWALL",
+     "rank": 1,
+     "design": "",
+     "sell": "",
+     "images": [
+      "https://m.media-amazon.com/images/I/71ZGegVSVWL._AC_SL1254_.jpg",
+      "https://m.media-amazon.com/images/I/810i8pCgduL._AC_SL1500_.jpg"
+     ]
+    },
+    {
+     "text": "【椅子】EXPEAK 铁杉木折叠 Adirondack 2 件（棕） 实木折叠 + 加宽扶手，火盆边两人对坐，收起来可叠放",
+     "price": "$242.24",
+     "link": "",
+     "asin": "B0H1B62DD9",
+     "cat": "椅子",
+     "brand": "EXPEAK",
+     "rank": 2,
+     "design": "",
+     "sell": "",
+     "images": [
+      "https://m.media-amazon.com/images/I/81iAYVXw8wL._AC_SL1254_.jpg",
+      "https://m.media-amazon.com/images/I/715aZ1orqFL._AC_SL1254_.jpg"
+     ]
+    },
+    {
+     "text": "【椅子】SERWALL HDPE 摇椅 2 件（黑） 一体成型 HDPE，摇弧加长，门廊常驻不用收，350 lb 承重",
+     "price": "$159.99",
+     "link": "",
+     "asin": "B0F9YYW94G",
+     "cat": "椅子",
+     "brand": "SERWALL",
+     "rank": 3,
+     "design": "",
+     "sell": "",
+     "images": [
+      "https://m.media-amazon.com/images/I/71mvrvdI5LL._AC_SL1500_.jpg",
+      "https://m.media-amazon.com/images/I/81b-Ofdq+CL._AC_SL1500_.jpg"
+     ]
+    },
+    {
+     "text": "【沙发】SERWALL HDPE 木纹沙发组（米白垫） 3 人位 + 2 单椅 + 茶几，木纹 HDPE 免维护，比实木轻一半",
+     "price": "$609.99",
+     "link": "",
+     "asin": "B0HNP2R2WH",
+     "cat": "沙发",
+     "brand": "SERWALL",
+     "rank": 4,
+     "design": "",
+     "sell": "",
+     "images": [
+      "https://m.media-amazon.com/images/I/71tyWPdbOxL._AC_SL1500_.jpg",
+      "https://m.media-amazon.com/images/I/71um1q9k4-L._AC_SL1500_.jpg"
+     ]
+    },
+    {
+     "text": "【沙发】LayinSun 铝制 4 件 + 火盆桌（深灰） 3 人位 + 2 单椅 + 火盆茶几，铝架防锈，深座厚垫",
+     "price": "$1,354.89",
+     "link": "",
+     "asin": "B0GK8RX5B6",
+     "cat": "沙发",
+     "brand": "LayinSun",
+     "rank": 5,
+     "design": "",
+     "sell": "",
+     "images": [
+      "https://m.media-amazon.com/images/I/81+mxIkG9BL._AC_SL1500_.jpg",
+      "https://m.media-amazon.com/images/I/71z7Ru-l7SL._AC_SL1500_.jpg"
+     ]
+    },
+    {
+     "text": "【沙发】SERWALL HDPE 8 件组合（浅灰） 3 人位 + 2 单椅 + 2 脚踏 + 茶几，模块化可拆开摆",
+     "price": "$631.74",
+     "link": "",
+     "asin": "B0FHDLJCGX",
+     "cat": "沙发",
+     "brand": "SERWALL",
+     "rank": 6,
+     "design": "",
+     "sell": "",
+     "images": [
+      "https://m.media-amazon.com/images/I/91CA5Q-ZofL._AC_SL1500_.jpg",
+      "https://m.media-amazon.com/images/I/71RAFzUjGdL._AC_SL1500_.jpg"
+     ]
+    },
+    {
+     "text": "【沙发】4 件铝制仿木扶手（浅灰） 双人位 + 2 单椅 + 茶几，仿木扶手 + 铝架，浅色垫不闷",
+     "price": "$379.99",
+     "link": "",
+     "asin": "B0FYFT5HLW",
+     "cat": "沙发",
+     "brand": "4 件铝制仿木扶手（浅灰）",
+     "rank": 7,
+     "design": "",
+     "sell": "",
+     "images": [
+      "https://m.media-amazon.com/images/I/91l-AYCm6uL._AC_SL1500_.jpg",
+      "https://m.media-amazon.com/images/I/713Ik9Z9RfL._AC_SL1500_.jpg"
+     ]
+    },
+    {
+     "text": "【沙发】Vakollia 4 件铝制（黑） 3 人位 + 2 单椅 + 茶几，加宽深座 + 厚坐垫，黑色框耐看",
+     "price": "$1,549.99",
+     "link": "",
+     "asin": "B0HRFLWZ58",
+     "cat": "沙发",
+     "brand": "Vakollia",
+     "rank": 8,
+     "design": "",
+     "sell": "",
+     "images": [
+      "https://m.media-amazon.com/images/I/91JX8jSEAIL._AC_SL1500_.jpg",
+      "https://m.media-amazon.com/images/I/81lEKYf9uvL._AC_SL1500_.jpg"
+     ]
+    },
+    {
+     "text": "【沙发】Sundale 铝制 5 座 + 火盆桌（卡其） 3 人位 + 2 单椅 + 火盆茶几，Olefin 厚垫，露台夜间主力",
+     "price": "$899.99",
+     "link": "",
+     "asin": "B0HDBCK54H",
+     "cat": "沙发",
+     "brand": "Sundale",
+     "rank": 9,
+     "design": "",
+     "sell": "",
+     "images": [
+      "https://m.media-amazon.com/images/I/91tUcNhY-8L._AC_SL1500_.jpg",
+      "https://m.media-amazon.com/images/I/81p1o6zHnsL._AC_SL1500_.jpg"
+     ]
+    },
+    {
+     "text": "【沙发】铝制加宽沙发组（深灰） 3 人位 + 2 单椅 + 茶几，27.5 英寸深座，靠背可调",
+     "price": "$671.48",
+     "link": "",
+     "asin": "B0HNS1R8N4",
+     "cat": "沙发",
+     "brand": "铝制加宽沙发组（深灰）",
+     "rank": 10,
+     "design": "",
+     "sell": "",
+     "images": [
+      "https://m.media-amazon.com/images/I/81r0eCINVoL._AC_SL1500_.jpg",
+      "https://m.media-amazon.com/images/I/71L7mGHtATL._AC_SL1500_.jpg"
+     ]
+    }
+   ],
+   "count": 10,
+   "nChair": 3,
+   "nSofa": 7,
+   "nImg": 20,
+   "note": "椅类榜仍被 Papasan 蛋椅、零重力与加热椅占据，非藤编可用款只剩 HDPE 旋转吧椅、铁杉木折叠 Adirondack 与 HDPE 摇椅三款；沙发榜 Wicker/PE Rattan 仍占多数，剔掉带 rope/woven 的铝制弧形组与半月组后，用木纹 HDPE、复合 HDPE 与铝架火盆组补位，按 3 椅 + 7 沙发组交付。"
+  },
   {
    "date": "2026-11-28",
    "items": [
