@@ -1,7 +1,107 @@
 {
- "generatedAt": "2026-11-30",
- "latest": "2026-11-30",
+ "generatedAt": "2026-12-03",
+ "latest": "2026-12-03",
  "days": [
+  {
+   "date": "2026-12-03",
+   "items": [
+    {
+     "text": "【椅】HDPE 摇椅三件套（白） 全 HDPE 板条 + 钢骨架，2 把摇椅 + 1 张边几；户外不褪色不开裂，免上油，白/灰两色。",
+     "price": "$299.99",
+     "link": "",
+     "asin": "B0HPK8NCTF",
+     "cat": "椅",
+     "brand": "HDPE",
+     "rank": 1,
+     "design": "全 HDPE 板条 + 钢骨架，2 把摇椅 + 1 张边几；户外不褪色不开裂，免上油，白/灰两色。",
+     "sell": "",
+     "images": [
+      "https://m.media-amazon.com/images/I/813DSfZAaTL._AC_SL1500_.jpg",
+      "https://m.media-amazon.com/images/I/61-b+gDQTbL._AC_SL1500_.jpg"
+     ]
+    },
+    {
+     "text": "【椅】HDPE 折叠 Adirondack（单把） HDPE 折叠款，带杯架，收起来只占一层；深座椅 + 宽扶手，比普通折叠椅稳。",
+     "price": "$82.77",
+     "link": "",
+     "asin": "B0FX28J3F9",
+     "cat": "椅",
+     "brand": "HDPE",
+     "rank": 2,
+     "design": "HDPE 折叠款，带杯架，收起来只占一层；深座椅 + 宽扶手，比普通折叠椅稳。",
+     "sell": "",
+     "images": [
+      "https://m.media-amazon.com/images/I/71h1A99pTPL._AC_SL1500_.jpg",
+      "https://m.media-amazon.com/images/I/71SgAxcFfTL._AC_SL1500_.jpg"
+     ]
+    },
+    {
+     "text": "【椅】柚木折叠餐椅 2 把 实心柚木 + 水性涂装，倾斜靠背与板条座面，可折叠收纳；户外一年补一次油即可。",
+     "price": "$129.99",
+     "link": "",
+     "asin": "B0HNDFVGBV",
+     "cat": "椅",
+     "brand": "柚木折叠餐椅",
+     "rank": 3,
+     "design": "实心柚木 + 水性涂装，倾斜靠背与板条座面，可折叠收纳；户外一年补一次油即可。",
+     "sell": "",
+     "images": [
+      "https://m.media-amazon.com/images/I/71guetJ8VTL._AC_SL1500_.jpg",
+      "https://m.media-amazon.com/images/I/81V0w3ya6lL._AC_SL1500_.jpg"
+     ]
+    },
+    {
+     "text": "【沙发】全铝八件套 + 火盆桌 全铝框 + 5.1 英寸厚垫；含 55,000 BTU 丙烷火盆桌与 360° 旋转摇椅，深座约 27 英寸。",
+     "price": "$1,479.99",
+     "link": "",
+     "asin": "B0HQZ4GQS4",
+     "cat": "沙发",
+     "brand": "全铝八件套",
+     "rank": 4,
+     "design": "全铝框 + 5.1 英寸厚垫；含 55,000 BTU 丙烷火盆桌与 360° 旋转摇椅，深座约 27 英寸。",
+     "sell": "",
+     "images": [
+      "https://m.media-amazon.com/images/I/91zEpND1USL._AC_SL1500_.jpg",
+      "https://m.media-amazon.com/images/I/81YG-iAkEkL._AC_SL1500_.jpg"
+     ]
+    },
+    {
+     "text": "【沙发】全铝五座（深座高背） 无焊缝铝框，25.2 英寸深座 + 9 英寸厚靠垫，Olefin 面料；抗锈、低异响，3 座 + 2 单椅 + 茶几。",
+     "price": "$689.99",
+     "link": "",
+     "asin": "B0HS48W1JK",
+     "cat": "沙发",
+     "brand": "全铝五座（深座高背）",
+     "rank": 5,
+     "design": "无焊缝铝框，25.2 英寸深座 + 9 英寸厚靠垫，Olefin 面料；抗锈、低异响，3 座 + 2 单椅 + 茶几。",
+     "sell": "",
+     "images": [
+      "https://m.media-amazon.com/images/I/81P81+RsX7L._AC_SL1500_.jpg",
+      "https://m.media-amazon.com/images/I/71Jyy3i2JML._AC_SL1500_.jpg"
+     ]
+    },
+    {
+     "text": "【沙发】金合欢木六件套 实心金合欢木框架 + 厚坐垫；3 人位 + 双人位 + 2 把 360° 旋转摇椅 + 茶几，木色偏深。",
+     "price": "$2,307.99",
+     "link": "",
+     "asin": "B0H259MSTC",
+     "cat": "沙发",
+     "brand": "金合欢木六件套",
+     "rank": 6,
+     "design": "实心金合欢木框架 + 厚坐垫；3 人位 + 双人位 + 2 把 360° 旋转摇椅 + 茶几，木色偏深。",
+     "sell": "",
+     "images": [
+      "https://m.media-amazon.com/images/I/A1g6OugX5vL._AC_SL1500_.jpg",
+      "https://m.media-amazon.com/images/I/711M91dnC2L._AC_SL1500_.jpg"
+     ]
+    }
+   ],
+   "count": 6,
+   "nChair": 3,
+   "nSofa": 3,
+   "nImg": 12,
+   "note": "今天非编织可用款只有 6 款：HDPE 摇椅三件套、HDPE 折叠 Adirondack、柚木折叠餐椅，以及全铝八件套带火盆、全铝五座、金合欢木六件套；其余 114 条为藤编/仿藤、蛋椅、零重力、加热与日光浴躺椅。"
+  },
   {
    "date": "2026-11-30",
    "items": [
