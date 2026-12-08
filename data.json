@@ -1,7 +1,167 @@
 {
- "generatedAt": "2026-12-07",
- "latest": "2026-12-07",
+ "generatedAt": "2026-12-08",
+ "latest": "2026-12-08",
  "days": [
+  {
+   "date": "2026-12-08",
+   "items": [
+    {
+     "text": "【椅】灰 HDPE 折叠 Adirondack 带脚踏（单把） HDPE 板条不开裂不褪色，双杯托 + 抽拉脚踏；座宽 22 英寸，折起后仅 9.8 英寸厚。",
+     "price": "$101.99",
+     "link": "",
+     "asin": "B0HN48G7S5",
+     "cat": "椅",
+     "brand": "灰",
+     "rank": 1,
+     "design": "HDPE 板条不开裂不褪色，双杯托 + 抽拉脚踏；座宽 22 英寸，折起后仅 9.8 英寸厚。",
+     "sell": "",
+     "images": [
+      "https://m.media-amazon.com/images/I/81alq4LBK0L._AC_SL1500_.jpg",
+      "https://m.media-amazon.com/images/I/81ypsLqkKmL._AC_SL1500_.jpg"
+     ]
+    },
+    {
+     "text": "【椅】蓝色 HDPE 叠放 Adirondack 2 把 SERWALL，2 把可叠成一摞省空间，座宽 21 英寸、座深 17.5 英寸；350 磅承重。",
+     "price": "$149.99",
+     "link": "",
+     "asin": "B0HDBF2Z67",
+     "cat": "椅",
+     "brand": "蓝色",
+     "rank": 2,
+     "design": "SERWALL，2 把可叠成一摞省空间，座宽 21 英寸、座深 17.5 英寸；350 磅承重。",
+     "sell": "",
+     "images": [
+      "https://m.media-amazon.com/images/I/718dtymOhbL._AC_SL1254_.jpg",
+      "https://m.media-amazon.com/images/I/71on3F7r7QL._AC_SL1500_.jpg"
+     ]
+    },
+    {
+     "text": "【椅】黑色 HDPE Adirondack 摇椅 2 把带脚踏 摇、固定、伸脚、收折四种用法；抽拉脚踏 + 双杯托，330 磅，全黑。",
+     "price": "$199.99",
+     "link": "",
+     "asin": "B0H93KWF2J",
+     "cat": "椅",
+     "brand": "黑色",
+     "rank": 3,
+     "design": "摇、固定、伸脚、收折四种用法；抽拉脚踏 + 双杯托，330 磅，全黑。",
+     "sell": "",
+     "images": [
+      "https://m.media-amazon.com/images/I/81MVghhp8sL._AC_SL1500_.jpg",
+      "https://m.media-amazon.com/images/I/81LH43TEiIL._AC_SL1500_.jpg"
+     ]
+    },
+    {
+     "text": "【椅】蓝色吊带餐椅 2 把（可叠放） 钢架 + Textilene 吊带，防水快干；弧背护腰，座高 17.5 英寸，叠放收纳。",
+     "price": "$42.49",
+     "link": "",
+     "asin": "B0HPJS3JD8",
+     "cat": "椅",
+     "brand": "蓝色吊带餐椅",
+     "rank": 4,
+     "design": "钢架 + Textilene 吊带，防水快干；弧背护腰，座高 17.5 英寸，叠放收纳。",
+     "sell": "",
+     "images": [
+      "https://m.media-amazon.com/images/I/91OQqxV-4ZL._AC_SL1500_.jpg",
+      "https://m.media-amazon.com/images/I/71D0ku6WaVL._AC_SL1500_.jpg"
+     ]
+    },
+    {
+     "text": "【椅】灰褐吊带餐椅 4 把（可叠放） 铁架粉末喷涂，单椅 400 磅；Teslin 网布透气，4 把叠成一摞。",
+     "price": "$85.99",
+     "link": "",
+     "asin": "B0HSNRL6SR",
+     "cat": "椅",
+     "brand": "灰褐吊带餐椅",
+     "rank": 5,
+     "design": "铁架粉末喷涂，单椅 400 磅；Teslin 网布透气，4 把叠成一摞。",
+     "sell": "",
+     "images": [
+      "https://m.media-amazon.com/images/I/918WHuBtyiL._AC_SL1500_.jpg",
+      "https://m.media-amazon.com/images/I/81R8yKpvl6L._AC_SL1500_.jpg"
+     ]
+    },
+    {
+     "text": "【沙发】全铝四件套 6 英寸厚垫 全铝框 + 6 英寸防水厚垫，深座；四件成套，米色，宽扶手。",
+     "price": "$1,547.99",
+     "link": "",
+     "asin": "B0HJ8G3MDB",
+     "cat": "沙发",
+     "brand": "全铝四件套",
+     "rank": 6,
+     "design": "全铝框 + 6 英寸防水厚垫，深座；四件成套，米色，宽扶手。",
+     "sell": "",
+     "images": [
+      "https://m.media-amazon.com/images/I/81CwBuQ-qCL._AC_SL1500_.jpg",
+      "https://m.media-amazon.com/images/I/71vDfFh4o7L._AC_SL1500_.jpg"
+     ]
+    },
+    {
+     "text": "【沙发】金合欢六座模组 FSC 认证实心金合欢，座宽 24 英寸 + 5.5 英寸厚垫；L 形六座可拆分布置。",
+     "price": "$1,179.99",
+     "link": "",
+     "asin": "B0H1WPQHMY",
+     "cat": "沙发",
+     "brand": "金合欢六座模组",
+     "rank": 7,
+     "design": "FSC 认证实心金合欢，座宽 24 英寸 + 5.5 英寸厚垫；L 形六座可拆分布置。",
+     "sell": "",
+     "images": [
+      "https://m.media-amazon.com/images/I/912CISAjSoL._AC_SL1500_.jpg",
+      "https://m.media-amazon.com/images/I/913ntCpqyEL._AC_SL1500_.jpg"
+     ]
+    },
+    {
+     "text": "【沙发】浅灰铝架 L 形六座 铝框 + 木扶手，座宽 23.6 英寸、座深 25.2 英寸；高密度海绵垫，浅灰。",
+     "price": "$599.99",
+     "link": "",
+     "asin": "B0HM84D647",
+     "cat": "沙发",
+     "brand": "浅灰铝架",
+     "rank": 8,
+     "design": "铝框 + 木扶手，座宽 23.6 英寸、座深 25.2 英寸；高密度海绵垫，浅灰。",
+     "sell": "",
+     "images": [
+      "https://m.media-amazon.com/images/I/81tkj4Y3uRL._AC_SL1500_.jpg",
+      "https://m.media-amazon.com/images/I/81cEYAbS9xL._AC_SL1500_.jpg"
+     ]
+    },
+    {
+     "text": "【沙发】石墨灰铝架五件套（带旋转椅） 铝框 + Olefin 面料 6 英寸厚垫；2 把 360 度旋转椅 + 三人位 + 茶几。",
+     "price": "$999.99",
+     "link": "",
+     "asin": "B0HLTG6PGX",
+     "cat": "沙发",
+     "brand": "石墨灰铝架五件套（带旋转椅）",
+     "rank": 9,
+     "design": "铝框 + Olefin 面料 6 英寸厚垫；2 把 360 度旋转椅 + 三人位 + 茶几。",
+     "sell": "",
+     "images": [
+      "https://m.media-amazon.com/images/I/810Gq1wU-lL._AC_SL1500_.jpg",
+      "https://m.media-amazon.com/images/I/81uvcKTMfML._AC_SL1500_.jpg"
+     ]
+    },
+    {
+     "text": "【沙发】金属双人位 + 木扶手 铁架 + 木扶手，450 磅承重；47.2 英寸宽，灰垫可拆洗，适合小院与门廊。",
+     "price": "$149.99",
+     "link": "",
+     "asin": "B0HS3R6BBM",
+     "cat": "沙发",
+     "brand": "金属双人位",
+     "rank": 10,
+     "design": "铁架 + 木扶手，450 磅承重；47.2 英寸宽，灰垫可拆洗，适合小院与门廊。",
+     "sell": "",
+     "images": [
+      "https://m.media-amazon.com/images/I/81kOQrUNX1L._AC_SL1500_.jpg",
+      "https://m.media-amazon.com/images/I/81Buxh7JQDL._AC_SL1500_.jpg"
+     ]
+    }
+   ],
+   "count": 10,
+   "nChair": 5,
+   "nSofa": 5,
+   "nImg": 20,
+   "note": "今天按 5 椅 + 5 沙发组交付，全部非编织：灰 HDPE 折叠 Adirondack 带抽拉脚踏（单把）、蓝 HDPE 叠放 Adirondack 2 把、黑 HDPE Adirondack 摇椅 2 把带脚踏、蓝吊带叠放餐椅 2 把、灰褐吊带餐椅 4 把；沙发侧是全铝四件套 6 英寸厚垫、金合欢六座模组、浅灰铝架 L 形六座、石墨灰铝架五件套带两把旋转椅、金属双人位配木扶手。今天椅类榜前 30 几乎全是 Papasan 蛋椅、零重力与加热椅、藤编吊篮，沙发页 PE Rattan 占多数，非编织可用项只剩铝合金、金合欢与 HDPE。"
+  },
   {
    "date": "2026-12-07",
    "items": [
