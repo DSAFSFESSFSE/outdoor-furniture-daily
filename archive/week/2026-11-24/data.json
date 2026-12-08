@@ -184,7 +184,8 @@
   "site": "hf",
   "group": "F",
   "p": 4,
-  "a": 4
+  "a": 4,
+  "created": "2026-10-28"
  },
  {
   "name": "MiniMaxAI/MiniMax-H3-Image",
@@ -197,7 +198,8 @@
   "site": "hf",
   "group": "F",
   "p": 1,
-  "a": 5
+  "a": 5,
+  "created": "2026-11-03"
  },
  {
   "name": "mlightcad/mlightcad",
@@ -223,7 +225,8 @@
   "site": "hf",
   "group": "F",
   "p": 2,
-  "a": 4
+  "a": 4,
+  "created": "2026-11-24"
  },
  {
   "name": "black-forest-labs/flux-3-image-klein",
@@ -236,7 +239,8 @@
   "site": "hf",
   "group": "F",
   "p": 2,
-  "a": 5
+  "a": 5,
+  "created": "2026-10-13"
  },
  {
   "name": "apple/DepthPro2",
@@ -249,7 +253,8 @@
   "site": "hf",
   "group": "F",
   "p": 2,
-  "a": 4
+  "a": 4,
+  "created": "2026-11-03"
  },
  {
   "name": "Pika-Labs/Pika-H3-Flex",
@@ -262,7 +267,8 @@
   "site": "hf",
   "group": "F",
   "p": 1,
-  "a": 5
+  "a": 5,
+  "created": "2026-10-29"
  },
  {
   "name": "Moh4696/open-3d-skills",
@@ -314,7 +320,8 @@
   "site": "hf",
   "group": "F",
   "p": 2,
-  "a": 5
+  "a": 5,
+  "created": "2026-11-10"
  },
  {
   "name": "richiewillmott/FreeShape",
@@ -353,6 +360,7 @@
   "site": "hf",
   "group": "F",
   "p": 4,
-  "a": 3
+  "a": 3,
+  "created": "2026-11-19"
  }
 ]
