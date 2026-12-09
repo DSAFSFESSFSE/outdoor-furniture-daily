@@ -1,7 +1,167 @@
 {
- "generatedAt": "2026-12-08",
- "latest": "2026-12-08",
+ "generatedAt": "2026-12-09",
+ "latest": "2026-12-09",
  "days": [
+  {
+   "date": "2026-12-09",
+   "items": [
+    {
+     "text": "【椅】柚木色 HDPE 阿迪朗达克 2 把（带抽拉脚踏） 可回收 HDPE 板条，日晒雨淋不裂不褪色；脚踏可抽出当躺靠，双杯托，2 把成对交付。",
+     "price": "$229.99",
+     "link": "",
+     "asin": "B0HCTNPFBY",
+     "cat": "椅",
+     "brand": "柚木色",
+     "rank": 1,
+     "design": "可回收 HDPE 板条，日晒雨淋不裂不褪色；脚踏可抽出当躺靠，双杯托，2 把成对交付。",
+     "sell": "",
+     "images": [
+      "https://m.media-amazon.com/images/I/711CfoFgcZL._AC_SL1500_.jpg",
+      "https://m.media-amazon.com/images/I/91jPHwQpDvL._AC_SL1500_.jpg"
+     ]
+    },
+    {
+     "text": "【椅】灰 Textilene 弹簧摇餐椅 2 把 C 型弹簧腿轻摇，加厚 Textilene 座面 + 泡棉坐垫；高背宽座，单椅承重 250 磅。",
+     "price": "$159.99",
+     "link": "",
+     "asin": "B0HMCN6BBC",
+     "cat": "椅",
+     "brand": "灰",
+     "rank": 2,
+     "design": "C 型弹簧腿轻摇，加厚 Textilene 座面 + 泡棉坐垫；高背宽座，单椅承重 250 磅。",
+     "sell": "",
+     "images": [
+      "https://m.media-amazon.com/images/I/917I9yzcllL._AC_SL1500_.jpg",
+      "https://m.media-amazon.com/images/I/91a3-5gYrhL._AC_SL1500_.jpg"
+     ]
+    },
+    {
+     "text": "【椅】蓝垫户外摇椅 3 件套（2 椅 + 边几） 铁架 + 6 英寸高回弹坐垫，弧形摇底，350 磅承重；配一张小边几，成套摆放。",
+     "price": "$299.99",
+     "link": "",
+     "asin": "B0HN4CMMB1",
+     "cat": "椅",
+     "brand": "蓝垫户外摇椅",
+     "rank": 3,
+     "design": "铁架 + 6 英寸高回弹坐垫，弧形摇底，350 磅承重；配一张小边几，成套摆放。",
+     "sell": "",
+     "images": [
+      "https://m.media-amazon.com/images/I/91CEjYeGt2L._AC_SL1500_.jpg",
+      "https://m.media-amazon.com/images/I/91jfs3C80mL._AC_SL1500_.jpg"
+     ]
+    },
+    {
+     "text": "【椅】金合欢 2 椅 + 茶几 3 件套 实心金合欢木框 + 橄榄绿坐垫，宽扶手；含配套茶几，适合庭院小坐。",
+     "price": "$440.99",
+     "link": "",
+     "asin": "B0GVMTHX5X",
+     "cat": "椅",
+     "brand": "金合欢",
+     "rank": 4,
+     "design": "实心金合欢木框 + 橄榄绿坐垫，宽扶手；含配套茶几，适合庭院小坐。",
+     "sell": "",
+     "images": [
+      "https://m.media-amazon.com/images/I/91RDqrrXQkL._AC_SL1500_.jpg",
+      "https://m.media-amazon.com/images/I/61xiyGmNeGL._AC_SL1500_.jpg"
+     ]
+    },
+    {
+     "text": "【沙发】黑色金属 7 座 5 件套 3 人位 + 双人位 + 2 单椅 + 茶几；4 英寸泡棉垫可拆洗，铁架配仿木扶手。",
+     "price": "$529.99",
+     "link": "",
+     "asin": "B0HRFJFSB6",
+     "cat": "沙发",
+     "brand": "黑色金属",
+     "rank": 5,
+     "design": "3 人位 + 双人位 + 2 单椅 + 茶几；4 英寸泡棉垫可拆洗，铁架配仿木扶手。",
+     "sell": "",
+     "images": [
+      "https://m.media-amazon.com/images/I/91YJhpjdlRL._AC_SL1500_.jpg",
+      "https://m.media-amazon.com/images/I/91J0C26WBOL._AC_SL1500_.jpg"
+     ]
+    },
+    {
+     "text": "【沙发】全铝 5 件套 6 英寸深座 全铝架单椅承重 400 磅，6 英寸防水厚垫，深座；五件成套，米灰配色。",
+     "price": "$2,015.99",
+     "link": "",
+     "asin": "B0HJ8JWBBR",
+     "cat": "沙发",
+     "brand": "全铝",
+     "rank": 6,
+     "design": "全铝架单椅承重 400 磅，6 英寸防水厚垫，深座；五件成套，米灰配色。",
+     "sell": "",
+     "images": [
+      "https://m.media-amazon.com/images/I/81gj81P9gwL._AC_SL1500_.jpg",
+      "https://m.media-amazon.com/images/I/71pqfFhuDeL._AC_SL1500_.jpg"
+     ]
+    },
+    {
+     "text": "【沙发】浅色全铝 4 件套（3 人 + 2 单椅 + 玻璃几） 全铝骨架 + Textilene 透气座面，含坐垫；可拆装，方便过门与换季收纳。",
+     "price": "$569.99",
+     "link": "",
+     "asin": "B0HG96VCHP",
+     "cat": "沙发",
+     "brand": "浅色全铝",
+     "rank": 7,
+     "design": "全铝骨架 + Textilene 透气座面，含坐垫；可拆装，方便过门与换季收纳。",
+     "sell": "",
+     "images": [
+      "https://m.media-amazon.com/images/I/91TFVV03o7L._AC_SL1500_.jpg",
+      "https://m.media-amazon.com/images/I/81pRysOndIL._AC_SL1500_.jpg"
+     ]
+    },
+    {
+     "text": "【沙发】铝架 4 件套 24 英寸宽座 3mm 厚铝框，24 英寸加宽座 + 6 英寸双层 28D 泡棉，105° 靠背；含茶几。",
+     "price": "$599.99",
+     "link": "",
+     "asin": "B0HLLCHL2B",
+     "cat": "沙发",
+     "brand": "铝架",
+     "rank": 8,
+     "design": "3mm 厚铝框，24 英寸加宽座 + 6 英寸双层 28D 泡棉，105° 靠背；含茶几。",
+     "sell": "",
+     "images": [
+      "https://m.media-amazon.com/images/I/81Fs0WlnXTL._AC_SL1500_.jpg",
+      "https://m.media-amazon.com/images/I/71imNGzxkcL._AC_SL1500_.jpg"
+     ]
+    },
+    {
+     "text": "【沙发】石墨灰铝架 L 形 6 座 加厚粉末喷涂铝框，深座 L 形可模块拼接；高回弹垫带绑带固定不跑位。",
+     "price": "$799.99",
+     "link": "",
+     "asin": "B0HM81YRRK",
+     "cat": "沙发",
+     "brand": "石墨灰铝架",
+     "rank": 9,
+     "design": "加厚粉末喷涂铝框，深座 L 形可模块拼接；高回弹垫带绑带固定不跑位。",
+     "sell": "",
+     "images": [
+      "https://m.media-amazon.com/images/I/819tfqq+BxL._AC_SL1500_.jpg",
+      "https://m.media-amazon.com/images/I/816AoZUcNGL._AC_SL1500_.jpg"
+     ]
+    },
+    {
+     "text": "【沙发】全铝一体式大沙发 厚壁纯铝 + 阳极氧化，5 英寸座垫 + 10 英寸靠背带腰托；整体式大沙发。",
+     "price": "$649.99",
+     "link": "",
+     "asin": "B0HN5238XP",
+     "cat": "沙发",
+     "brand": "全铝一体式大沙发",
+     "rank": 10,
+     "design": "厚壁纯铝 + 阳极氧化，5 英寸座垫 + 10 英寸靠背带腰托；整体式大沙发。",
+     "sell": "",
+     "images": [
+      "https://m.media-amazon.com/images/I/8107neXAdGL._AC_SL1500_.jpg",
+      "https://m.media-amazon.com/images/I/81Sy+3jEXCL._AC_SL1500_.jpg"
+     ]
+    }
+   ],
+   "count": 10,
+   "nChair": 4,
+   "nSofa": 6,
+   "nImg": 20,
+   "note": "今天按 4 椅 + 6 沙发组交付，全部非编织：柚木色 HDPE 阿迪朗达克 2 把带抽拉脚踏、灰 Textilene 弹簧摇餐椅 2 把、蓝垫铁架摇椅 3 件套（2 椅 + 边几）、金合欢 2 椅 + 茶几 3 件套；沙发侧是黑色金属 7 座 5 件套、全铝 5 件套 6 英寸深座、浅色全铝 4 件套、铝架 24 英寸宽座 4 件套、石墨灰铝架 L 形 6 座、全铝一体式大沙发。椅类榜被 Papasan 蛋椅、零重力与加热椅、藤编吊篮占满，非编织且非白底/室内图的可用款只有 4 组，因此未凑 5+5。"
+  },
   {
    "date": "2026-12-08",
    "items": [
