@@ -1,37 +1,52 @@
 [
  {
   "name": "coreyhaines31/marketingskills",
-  "stars": 64787,
+  "stars": 66150,
   "cat": "ai_content",
   "days": [
-   "2026-12-07"
+   "2026-12-11",
+   "2026-12-14"
+  ],
+  "count": 2,
+  "site": "github",
+  "group": "E",
+  "p": 2,
+  "a": 4
+ },
+ {
+  "name": "phaserjs/phaser",
+  "stars": 41039,
+  "cat": "3d_render",
+  "days": [
+   "2026-12-11"
   ],
   "count": 1,
   "site": "github",
-  "group": "E",
+  "group": "A",
   "p": 2,
   "a": 3
  },
  {
   "name": "ahujasid/mcp-for-blender",
-  "stars": 37612,
+  "stars": 38798,
   "cat": "3d_model",
   "days": [
-   "2026-12-03"
+   "2026-12-11",
+   "2026-12-14"
   ],
-  "count": 1,
+  "count": 2,
   "site": "github",
   "group": "C",
   "p": 4,
   "a": 4
  },
  {
-  "name": "AgriciDaniel/claude-seo",
-  "stars": 34951,
-  "cat": "ai_content",
+  "name": "medusajs/medusa",
+  "stars": 37707,
+  "cat": "dtc",
   "days": [
-   "2026-12-03",
-   "2026-12-07"
+   "2026-12-12",
+   "2026-12-14"
   ],
   "count": 2,
   "site": "github",
@@ -40,25 +55,37 @@
   "a": 2
  },
  {
-  "name": "earthtojake/text-to-cad",
-  "stars": 28225,
-  "cat": "3d_model",
+  "name": "AgriciDaniel/claude-seo",
+  "stars": 35723,
+  "cat": "ai_content",
   "days": [
-   "2026-12-03",
-   "2026-12-07"
+   "2026-12-14"
   ],
-  "count": 2,
+  "count": 1,
   "site": "github",
-  "group": "C",
-  "p": 4,
+  "group": "E",
+  "p": 3,
+  "a": 2
+ },
+ {
+  "name": "plausible/analytics",
+  "stars": 30099,
+  "cat": "dtc",
+  "days": [
+   "2026-12-14"
+  ],
+  "count": 1,
+  "site": "github",
+  "group": "E",
+  "p": 2,
   "a": 2
  },
  {
   "name": "lemomo-ai/lemo-opuscar",
-  "stars": 26354,
+  "stars": 29401,
   "cat": "3d_render",
   "days": [
-   "2026-12-07"
+   "2026-12-08"
   ],
   "count": 1,
   "site": "github",
@@ -67,12 +94,70 @@
   "a": 4
  },
  {
-  "name": "img2threejs/img2threejs",
-  "stars": 22815,
+  "name": "pascalorg/editor",
+  "stars": 26207,
   "cat": "3d_render",
   "days": [
-   "2026-12-03",
-   "2026-12-07"
+   "2026-12-14"
+  ],
+  "count": 1,
+  "site": "github",
+  "group": "B",
+  "p": 5,
+  "a": 2
+ },
+ {
+  "name": "danielgatis/rembg",
+  "stars": 26145,
+  "cat": "ai_content",
+  "days": [
+   "2026-12-12"
+  ],
+  "count": 1,
+  "site": "github",
+  "group": "D",
+  "p": 2,
+  "a": 5
+ },
+ {
+  "name": "saleor/saleor",
+  "stars": 23660,
+  "cat": "dtc",
+  "days": [
+   "2026-12-12",
+   "2026-12-14"
+  ],
+  "count": 2,
+  "site": "github",
+  "group": "E",
+  "p": 3,
+  "a": 1
+ },
+ {
+  "name": "wrong-nebula/sculta",
+  "stars": 23514,
+  "cat": "3d_model",
+  "days": [
+   "2026-12-08",
+   "2026-12-09",
+   "2026-12-10",
+   "2026-12-11",
+   "2026-12-12",
+   "2026-12-14"
+  ],
+  "count": 6,
+  "site": "github",
+  "group": "C",
+  "p": 5,
+  "a": 3
+ },
+ {
+  "name": "img2threejs/img2threejs",
+  "stars": 23175,
+  "cat": "3d_render",
+  "days": [
+   "2026-12-12",
+   "2026-12-14"
   ],
   "count": 2,
   "site": "github",
@@ -82,13 +167,15 @@
  },
  {
   "name": "tangency-labs/solidcraft",
-  "stars": 20187,
+  "stars": 21386,
   "cat": "3d_model",
   "days": [
-   "2026-12-03",
-   "2026-12-07"
+   "2026-12-08",
+   "2026-12-10",
+   "2026-12-11",
+   "2026-12-14"
   ],
-  "count": 2,
+  "count": 4,
   "site": "github",
   "group": "C",
   "p": 5,
@@ -96,37 +183,51 @@
  },
  {
   "name": "gamedev-skills/awesome-gamedev-agent-skills",
-  "stars": 13666,
+  "stars": 15099,
   "cat": "3d_render",
   "days": [
-   "2026-12-07"
+   "2026-12-08",
+   "2026-12-10"
   ],
-  "count": 1,
+  "count": 2,
   "site": "github",
   "group": "A",
   "p": 2,
   "a": 3
  },
  {
-  "name": "wrong-nebula/forma",
-  "stars": 11235,
-  "cat": "3d_model",
+  "name": "miqdadbadjuber/anti-slop",
+  "stars": 11357,
+  "cat": "ai_content",
   "days": [
-   "2026-12-03",
-   "2026-12-07"
+   "2026-12-08",
+   "2026-12-14"
   ],
   "count": 2,
   "site": "github",
+  "group": "D",
+  "p": 2,
+  "a": 4
+ },
+ {
+  "name": "zeux/meshoptimizer",
+  "stars": 9493,
+  "cat": "3d_render",
+  "days": [
+   "2026-12-09"
+  ],
+  "count": 1,
+  "site": "github",
   "group": "C",
-  "p": 4,
-  "a": 3
+  "p": 3,
+  "a": 2
  },
  {
   "name": "Ryze-AI-Adgent/marketing-engineering-skills",
-  "stars": 9192,
+  "stars": 9301,
   "cat": "dtc",
   "days": [
-   "2026-12-03"
+   "2026-12-08"
   ],
   "count": 1,
   "site": "github",
@@ -135,37 +236,11 @@
   "a": 3
  },
  {
-  "name": "arjun988/blender-skills",
-  "stars": 6121,
-  "cat": "3d_model",
-  "days": [
-   "2026-12-07"
-  ],
-  "count": 1,
-  "site": "github",
-  "group": "C",
-  "p": 4,
-  "a": 2
- },
- {
-  "name": "ArthurBrussee/brush",
-  "stars": 5438,
-  "cat": "3d_render",
-  "days": [
-   "2026-12-03"
-  ],
-  "count": 1,
-  "site": "github",
-  "group": "A",
-  "p": 3,
-  "a": 4
- },
- {
-  "name": "iart-ai/motion-skills",
-  "stars": 2710,
+  "name": "kaankiziltug/logo-design-skill",
+  "stars": 9245,
   "cat": "design",
   "days": [
-   "2026-12-03"
+   "2026-12-08"
   ],
   "count": 1,
   "site": "github",
@@ -174,108 +249,64 @@
   "a": 5
  },
  {
-  "name": "speridlabs/idol",
-  "stars": 1918,
-  "likes": 1918,
-  "downloads": 23864,
-  "cat": "hf",
-  "days": [],
-  "count": 1,
-  "site": "hf",
-  "group": "F",
-  "p": 4,
-  "a": 4,
-  "created": "2026-10-28"
- },
- {
-  "name": "MiniMaxAI/MiniMax-H3-Image",
-  "stars": 1603,
-  "likes": 1603,
-  "downloads": 1406142,
-  "cat": "hf",
-  "days": [],
-  "count": 1,
-  "site": "hf",
-  "group": "F",
-  "p": 1,
-  "a": 5,
-  "created": "2026-11-03"
- },
- {
-  "name": "mlightcad/mlightcad",
-  "stars": 1314,
-  "cat": "3d_render",
+  "name": "aimeos/aimeos-laravel",
+  "stars": 8716,
+  "cat": "dtc",
   "days": [
-   "2026-12-07"
+   "2026-12-10"
   ],
   "count": 1,
   "site": "github",
-  "group": "B",
+  "group": "E",
+  "p": 3,
+  "a": 1
+ },
+ {
+  "name": "arjun988/blender-skills",
+  "stars": 7457,
+  "cat": "3d_model",
+  "days": [
+   "2026-12-10"
+  ],
+  "count": 1,
+  "site": "github",
+  "group": "C",
   "p": 4,
   "a": 2
  },
  {
-  "name": "kandinskylab/Kandinsky-ImageSR-2.0",
-  "stars": 1237,
-  "likes": 1237,
-  "downloads": 10616,
-  "cat": "hf",
-  "days": [],
-  "count": 1,
-  "site": "hf",
-  "group": "F",
-  "p": 2,
-  "a": 4,
-  "created": "2026-11-24"
- },
- {
-  "name": "black-forest-labs/flux-3-image-klein",
-  "stars": 1213,
-  "likes": 1213,
-  "downloads": 121146,
-  "cat": "hf",
-  "days": [],
-  "count": 1,
-  "site": "hf",
-  "group": "F",
-  "p": 2,
-  "a": 5,
-  "created": "2026-10-13"
- },
- {
-  "name": "apple/DepthPro2",
-  "stars": 681,
-  "likes": 681,
-  "downloads": 0,
-  "cat": "hf",
-  "days": [],
-  "count": 1,
-  "site": "hf",
-  "group": "F",
-  "p": 2,
-  "a": 4,
-  "created": "2026-11-03"
- },
- {
-  "name": "Pika-Labs/Pika-H3-Flex",
-  "stars": 619,
-  "likes": 619,
-  "downloads": 147570,
-  "cat": "hf",
-  "days": [],
-  "count": 1,
-  "site": "hf",
-  "group": "F",
-  "p": 1,
-  "a": 5,
-  "created": "2026-10-29"
- },
- {
-  "name": "Moh4696/open-3d-skills",
-  "stars": 618,
+  "name": "bilalgursen/liquid-glass",
+  "stars": 6598,
   "cat": "3d_render",
   "days": [
-   "2026-12-03"
+   "2026-12-12",
+   "2026-12-14"
+  ],
+  "count": 2,
+  "site": "github",
+  "group": "A",
+  "p": 3,
+  "a": 5
+ },
+ {
+  "name": "nateherkai/scroll-craft",
+  "stars": 6360,
+  "cat": "ai_content",
+  "days": [
+   "2026-12-10"
+  ],
+  "count": 1,
+  "site": "github",
+  "group": "D",
+  "p": 2,
+  "a": 4
+ },
+ {
+  "name": "ArthurBrussee/brush",
+  "stars": 5494,
+  "cat": "3d_render",
+  "days": [
+   "2026-12-08"
   ],
   "count": 1,
   "site": "github",
@@ -284,24 +315,65 @@
   "a": 4
  },
  {
-  "name": "SpatiaOS/Procedura",
-  "stars": 504,
-  "cat": "3d_model",
+  "name": "aimeos/aimeos",
+  "stars": 5483,
+  "cat": "dtc",
   "days": [
-   "2026-12-03"
+   "2026-12-09"
   ],
   "count": 1,
   "site": "github",
-  "group": "C",
+  "group": "E",
   "p": 3,
-  "a": 2
+  "a": 1
  },
  {
-  "name": "xjli360/sealeap-amazon-skills",
-  "stars": 471,
-  "cat": "amazon",
+  "name": "build123d/build123d",
+  "stars": 4103,
+  "cat": "3d_model",
   "days": [
-   "2026-12-07"
+   "2026-12-09"
+  ],
+  "count": 1,
+  "site": "github",
+  "group": "B",
+  "p": 4,
+  "a": 1
+ },
+ {
+  "name": "Qwen/Qwen-Image-2.1",
+  "stars": 3791,
+  "likes": 3791,
+  "downloads": 317875,
+  "created": "2026-09-14",
+  "cat": "hf",
+  "days": [],
+  "count": 1,
+  "site": "hf",
+  "group": "F",
+  "p": 2,
+  "a": 4
+ },
+ {
+  "name": "baidu/Unlimited-SVG",
+  "stars": 3251,
+  "likes": 3251,
+  "downloads": 40463,
+  "created": "2026-11-25",
+  "cat": "hf",
+  "days": [],
+  "count": 1,
+  "site": "hf",
+  "group": "F",
+  "p": 3,
+  "a": 4
+ },
+ {
+  "name": "crbnos/carbon",
+  "stars": 2896,
+  "cat": "quoting",
+  "days": [
+   "2026-12-12"
   ],
   "count": 1,
   "site": "github",
@@ -310,38 +382,225 @@
   "a": 1
  },
  {
-  "name": "briaai/RMBG-3.0",
-  "stars": 229,
-  "likes": 229,
-  "downloads": 868,
+  "name": "Sandflow-ai/sand3d",
+  "stars": 2598,
+  "cat": "3d_model",
+  "days": [
+   "2026-12-12"
+  ],
+  "count": 1,
+  "site": "github",
+  "group": "C",
+  "p": 3,
+  "a": 1
+ },
+ {
+  "name": "ossia/score",
+  "stars": 2114,
+  "cat": "design",
+  "days": [
+   "2026-12-09"
+  ],
+  "count": 1,
+  "site": "github",
+  "group": "D",
+  "p": 1,
+  "a": 2
+ },
+ {
+  "name": "XiaoyeCodes/code-animation-prompts",
+  "stars": 2052,
+  "cat": "design",
+  "days": [
+   "2026-12-10"
+  ],
+  "count": 1,
+  "site": "github",
+  "group": "D",
+  "p": 2,
+  "a": 4
+ },
+ {
+  "name": "fogleman/sdf",
+  "stars": 2032,
+  "cat": "3d_model",
+  "days": [
+   "2026-12-08",
+   "2026-12-10"
+  ],
+  "count": 2,
+  "site": "github",
+  "group": "C",
+  "p": 3,
+  "a": 2
+ },
+ {
+  "name": "Aaryan1524/Visualize",
+  "stars": 1947,
+  "cat": "3d_render",
+  "days": [
+   "2026-12-08"
+  ],
+  "count": 1,
+  "site": "github",
+  "group": "A",
+  "p": 3,
+  "a": 4
+ },
+ {
+  "name": "everyinfra/everyinfra-agent-plugins",
+  "stars": 1649,
+  "cat": "amazon",
+  "days": [
+   "2026-12-08"
+  ],
+  "count": 1,
+  "site": "github",
+  "group": "E",
+  "p": 2,
+  "a": 1
+ },
+ {
+  "name": "dansugc/reverse-engineer-marketing",
+  "stars": 1582,
+  "cat": "ai_content",
+  "days": [
+   "2026-12-12"
+  ],
+  "count": 1,
+  "site": "github",
+  "group": "E",
+  "p": 2,
+  "a": 3
+ },
+ {
+  "name": "lakshaybhushan/vecto3d",
+  "stars": 1495,
+  "cat": "3d_model",
+  "days": [
+   "2026-12-11"
+  ],
+  "count": 1,
+  "site": "github",
+  "group": "C",
+  "p": 3,
+  "a": 3
+ },
+ {
+  "name": "kandinskylab/Kandinsky-ImageSR-2.0",
+  "stars": 1485,
+  "likes": 1485,
+  "downloads": 13798,
+  "created": "2026-11-24",
   "cat": "hf",
   "days": [],
   "count": 1,
   "site": "hf",
   "group": "F",
   "p": 2,
-  "a": 5,
-  "created": "2026-11-10"
+  "a": 4
  },
  {
-  "name": "richiewillmott/FreeShape",
-  "stars": 117,
-  "cat": "3d_model",
+  "name": "blixvip/NullMotion",
+  "stars": 1457,
+  "cat": "design",
   "days": [
-   "2026-12-03"
+   "2026-12-09"
   ],
   "count": 1,
   "site": "github",
-  "group": "B",
-  "p": 5,
+  "group": "D",
+  "p": 2,
+  "a": 4
+ },
+ {
+  "name": "liebridunin1973/meshmuse",
+  "stars": 1446,
+  "cat": "3d_model",
+  "days": [
+   "2026-12-10"
+  ],
+  "count": 1,
+  "site": "github",
+  "group": "C",
+  "p": 4,
+  "a": 3
+ },
+ {
+  "name": "EL4CTEO/rust-blender-mcp",
+  "stars": 1416,
+  "cat": "3d_model",
+  "days": [
+   "2026-12-08",
+   "2026-12-10"
+  ],
+  "count": 2,
+  "site": "github",
+  "group": "C",
+  "p": 4,
+  "a": 2
+ },
+ {
+  "name": "lucas-martinic/polyfork-catalog",
+  "stars": 1123,
+  "cat": "3d_render",
+  "days": [
+   "2026-12-12"
+  ],
+  "count": 1,
+  "site": "github",
+  "group": "A",
+  "p": 2,
+  "a": 4
+ },
+ {
+  "name": "Qwen/Qwen-Image-2.1-Turbo",
+  "stars": 1121,
+  "likes": 1121,
+  "downloads": 31766,
+  "created": "2026-10-09",
+  "cat": "hf",
+  "days": [],
+  "count": 1,
+  "site": "hf",
+  "group": "F",
+  "p": 2,
+  "a": 3
+ },
+ {
+  "name": "ccore/Qwen3.5-4B-3D-Coder",
+  "stars": 1069,
+  "likes": 1069,
+  "downloads": 586944,
+  "created": "2026-10-25",
+  "cat": "hf",
+  "days": [],
+  "count": 1,
+  "site": "hf",
+  "group": "F",
+  "p": 4,
   "a": 1
  },
  {
-  "name": "Wangtielong/cad-to-3d",
-  "stars": 62,
+  "name": "ideogram-ai/Ideogram-4.6-dev",
+  "stars": 1014,
+  "likes": 1014,
+  "downloads": 6432,
+  "created": "2026-12-01",
+  "cat": "hf",
+  "days": [],
+  "count": 1,
+  "site": "hf",
+  "group": "F",
+  "p": 2,
+  "a": 5
+ },
+ {
+  "name": "IceCreamYou/THREE.Terrain",
+  "stars": 935,
   "cat": "3d_render",
   "days": [
-   "2026-12-07"
+   "2026-12-11"
   ],
   "count": 1,
   "site": "github",
@@ -350,17 +609,226 @@
   "a": 3
  },
  {
-  "name": "wushuang98/Direct3D-V3",
-  "stars": 35,
-  "likes": 35,
-  "downloads": 3934,
+  "name": "specklesystems/speckle-server",
+  "stars": 871,
+  "cat": "3d_render",
+  "days": [
+   "2026-12-11"
+  ],
+  "count": 1,
+  "site": "github",
+  "group": "A",
+  "p": 4,
+  "a": 2
+ },
+ {
+  "name": "JamesDimachkie/make-the-film",
+  "stars": 827,
+  "cat": "design",
+  "days": [
+   "2026-12-09"
+  ],
+  "count": 1,
+  "site": "github",
+  "group": "D",
+  "p": 2,
+  "a": 4
+ },
+ {
+  "name": "Viggle/Qwen-Image-2.1-viggle-turbo",
+  "stars": 794,
+  "likes": 794,
+  "downloads": 215741,
+  "created": "2026-09-22",
   "cat": "hf",
   "days": [],
   "count": 1,
   "site": "hf",
   "group": "F",
+  "p": 2,
+  "a": 3
+ },
+ {
+  "name": "deadsy/sdfx",
+  "stars": 634,
+  "cat": "3d_model",
+  "days": [
+   "2026-12-09"
+  ],
+  "count": 1,
+  "site": "github",
+  "group": "C",
+  "p": 3,
+  "a": 1
+ },
+ {
+  "name": "PramaLLC/BEN3",
+  "stars": 557,
+  "likes": 557,
+  "downloads": 2356,
+  "created": "2026-12-01",
+  "cat": "hf",
+  "days": [],
+  "count": 1,
+  "site": "hf",
+  "group": "F",
+  "p": 2,
+  "a": 4
+ },
+ {
+  "name": "mintdotgg/mint-playground",
+  "stars": 486,
+  "cat": "3d_render",
+  "days": [
+   "2026-12-09"
+  ],
+  "count": 1,
+  "site": "github",
+  "group": "A",
+  "p": 2,
+  "a": 3
+ },
+ {
+  "name": "reutalmodil1979/clayvane-sculpt",
+  "stars": 443,
+  "cat": "3d_model",
+  "days": [
+   "2026-12-11"
+  ],
+  "count": 1,
+  "site": "github",
+  "group": "C",
+  "p": 3,
+  "a": 3
+ },
+ {
+  "name": "lipszuperna1977/quadloom-retopo",
+  "stars": 433,
+  "cat": "3d_model",
+  "days": [
+   "2026-12-11"
+  ],
+  "count": 1,
+  "site": "github",
+  "group": "C",
   "p": 4,
-  "a": 3,
-  "created": "2026-11-19"
+  "a": 2
+ },
+ {
+  "name": "zeasin/qihang-erp-open",
+  "stars": 343,
+  "cat": "dtc",
+  "days": [
+   "2026-12-10"
+  ],
+  "count": 1,
+  "site": "github",
+  "group": "E",
+  "p": 3,
+  "a": 1
+ },
+ {
+  "name": "michaelheina/threejs-cinematic-skill-for-agents",
+  "stars": 289,
+  "cat": "3d_render",
+  "days": [
+   "2026-12-09"
+  ],
+  "count": 1,
+  "site": "github",
+  "group": "A",
+  "p": 3,
+  "a": 4
+ },
+ {
+  "name": "zeon-studio/commerceplate",
+  "stars": 287,
+  "cat": "dtc",
+  "days": [
+   "2026-12-11"
+  ],
+  "count": 1,
+  "site": "github",
+  "group": "E",
+  "p": 2,
+  "a": 2
+ },
+ {
+  "name": "thatrebeccarae/claude-marketing",
+  "stars": 247,
+  "cat": "dtc",
+  "days": [
+   "2026-12-10"
+  ],
+  "count": 1,
+  "site": "github",
+  "group": "E",
+  "p": 2,
+  "a": 3
+ },
+ {
+  "name": "emirmrkaljevic/mesh2cad",
+  "stars": 191,
+  "cat": "3d_model",
+  "days": [
+   "2026-12-12"
+  ],
+  "count": 1,
+  "site": "github",
+  "group": "C",
+  "p": 4,
+  "a": 1
+ },
+ {
+  "name": "omnimux-ai/omnimux-client",
+  "stars": 180,
+  "cat": "ai_content",
+  "days": [
+   "2026-12-12"
+  ],
+  "count": 1,
+  "site": "github",
+  "group": "D",
+  "p": 2,
+  "a": 4
+ },
+ {
+  "name": "soyenriquerocha/claude-ads",
+  "stars": 121,
+  "cat": "ai_content",
+  "days": [
+   "2026-12-11"
+  ],
+  "count": 1,
+  "site": "github",
+  "group": "E",
+  "p": 2,
+  "a": 3
+ },
+ {
+  "name": "yapengl490-cmd/order-policy-assistant",
+  "stars": 116,
+  "cat": "dtc",
+  "days": [
+   "2026-12-09"
+  ],
+  "count": 1,
+  "site": "github",
+  "group": "E",
+  "p": 2,
+  "a": 1
+ },
+ {
+  "name": "MakeSomeFakeNews/lemon-ecom",
+  "stars": 27,
+  "cat": "amazon",
+  "days": [
+   "2026-12-09"
+  ],
+  "count": 1,
+  "site": "github",
+  "group": "E",
+  "p": 2,
+  "a": 2
  }
 ]
