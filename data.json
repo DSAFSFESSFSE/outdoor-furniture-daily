@@ -1,7 +1,152 @@
 {
- "generatedAt": "2026-12-12",
- "latest": "2026-12-12",
+ "generatedAt": "2026-12-14",
+ "latest": "2026-12-14",
  "days": [
+  {
+   "date": "2026-12-14",
+   "items": [
+    {
+     "text": "【椅】白色 HDPE 折叠阿迪朗达克 2 把 三档靠背可调，扶手带杯托，80% 预装；HDPE 不裂不褪色，单椅承 380 磅。",
+     "price": "$185.71",
+     "link": "",
+     "asin": "B0HHFB15PN",
+     "cat": "椅",
+     "brand": "白色",
+     "rank": 1,
+     "design": "三档靠背可调，扶手带杯托，80% 预装；HDPE 不裂不褪色，单椅承 380 磅。",
+     "sell": "",
+     "images": [
+      "https://m.media-amazon.com/images/I/71hC4gOQmcL._AC_SL1500_.jpg",
+      "https://m.media-amazon.com/images/I/614RXZIODEL._AC_SL1500_.jpg"
+     ]
+    },
+    {
+     "text": "【椅】深灰 Textilene 旋转摇餐椅 2 把 360° 旋转 + 15° 轻摇，透气网布配钢架，15 分钟装好，适合长桌成套。",
+     "price": "$199.99",
+     "link": "",
+     "asin": "B0HCNKT6QK",
+     "cat": "椅",
+     "brand": "深灰",
+     "rank": 2,
+     "design": "360° 旋转 + 15° 轻摇，透气网布配钢架，15 分钟装好，适合长桌成套。",
+     "sell": "",
+     "images": [
+      "https://m.media-amazon.com/images/I/81JxfvDbS+L._AC_SL1500_.jpg",
+      "https://m.media-amazon.com/images/I/61digUBi4bL._AC_SL1024_.jpg"
+     ]
+    },
+    {
+     "text": "【椅】薄荷绿实木摇椅 弧形摇底配加宽座面，实木框架承 450 磅，木色清透，适合门廊与阳台。",
+     "price": "$75.99",
+     "link": "",
+     "asin": "B0HD5F5P9Y",
+     "cat": "椅",
+     "brand": "薄荷绿实木摇椅",
+     "rank": 3,
+     "design": "弧形摇底配加宽座面，实木框架承 450 磅，木色清透，适合门廊与阳台。",
+     "sell": "",
+     "images": [
+      "https://m.media-amazon.com/images/I/71mz5Gn5mmL._AC_SL1500_.jpg",
+      "https://m.media-amazon.com/images/I/61TjrSg8bRL._AC_SL1500_.jpg"
+     ]
+    },
+    {
+     "text": "【沙发】石墨灰全铝 8 件带 4 张旋转椅 3 座沙发 + 4 张 360° 旋转椅 + 茶几，Olefin 面料抗晒，铝架防锈。",
+     "price": "$1,199.99",
+     "link": "",
+     "asin": "B0HLT79V35",
+     "cat": "沙发",
+     "brand": "石墨灰全铝",
+     "rank": 4,
+     "design": "3 座沙发 + 4 张 360° 旋转椅 + 茶几，Olefin 面料抗晒，铝架防锈。",
+     "sell": "",
+     "images": [
+      "https://m.media-amazon.com/images/I/81SbhkXnWsL._AC_SL1500_.jpg",
+      "https://m.media-amazon.com/images/I/81uvcKTMfML._AC_SL1500_.jpg"
+     ]
+    },
+    {
+     "text": "【沙发】米色垫全铝 6 件模块组 模块可自由拼，重载铝架 + 软垫，低扶手线条干净，小院与露台都好摆。",
+     "price": "$569.99",
+     "link": "",
+     "asin": "B0HPTLQBWC",
+     "cat": "沙发",
+     "brand": "米色垫全铝",
+     "rank": 5,
+     "design": "模块可自由拼，重载铝架 + 软垫，低扶手线条干净，小院与露台都好摆。",
+     "sell": "",
+     "images": [
+      "https://m.media-amazon.com/images/I/91P1MQqZ6SL._AC_SL1500_.jpg",
+      "https://m.media-amazon.com/images/I/81Sr5dp0veL._AC_SL1500_.jpg"
+     ]
+    },
+    {
+     "text": "【沙发】黑 HDPE 4 件（双人位 + 2 椅 + 茶几） HDPE 木纹实心料，隐藏螺丝与圆角，宽扶手；一套四人坐，免维护。",
+     "price": "$459.99",
+     "link": "",
+     "asin": "B0HC2SDPGL",
+     "cat": "沙发",
+     "brand": "黑",
+     "rank": 6,
+     "design": "HDPE 木纹实心料，隐藏螺丝与圆角，宽扶手；一套四人坐，免维护。",
+     "sell": "",
+     "images": [
+      "https://m.media-amazon.com/images/I/91fCrOizbBL._AC_SL1500_.jpg",
+      "https://m.media-amazon.com/images/I/618ZczBxdmL._AC_SL1500_.jpg"
+     ]
+    },
+    {
+     "text": "【沙发】白 HDPE 摇椅 3 件套（2 椅 + 储物几） 两张摇椅 + 双层 HDPE 储物几，坐垫可拆洗，小阳台与门廊刚好。",
+     "price": "$69.99",
+     "link": "",
+     "asin": "B0HFZMZ3GF",
+     "cat": "沙发",
+     "brand": "白",
+     "rank": 7,
+     "design": "两张摇椅 + 双层 HDPE 储物几，坐垫可拆洗，小阳台与门廊刚好。",
+     "sell": "",
+     "images": [
+      "https://m.media-amazon.com/images/I/91SRzplhUlL._AC_SL1500_.jpg",
+      "https://m.media-amazon.com/images/I/8144mK-i2OL._AC_SL1500_.jpg"
+     ]
+    },
+    {
+     "text": "【沙发】黑铝 10 件 11 座带火盆 火盆桌 + 独立茶几双桌，26 英寸宽座、27.5 英寸深，5 英寸厚垫。",
+     "price": "$1,499.99",
+     "link": "",
+     "asin": "B0HP9XW7R2",
+     "cat": "沙发",
+     "brand": "黑铝",
+     "rank": 8,
+     "design": "火盆桌 + 独立茶几双桌，26 英寸宽座、27.5 英寸深，5 英寸厚垫。",
+     "sell": "",
+     "images": [
+      "https://m.media-amazon.com/images/I/81Cu7WOVevL._AC_SL1500_.jpg",
+      "https://m.media-amazon.com/images/I/817MotRyU9L._AC_SL1500_.jpg"
+     ]
+    },
+    {
+     "text": "【沙发】石墨灰全铝 5 件带 44 英寸火盆 超大深座 + 6 英寸厚垫，44 英寸火盆桌，单座承 450 磅，适合大露台。",
+     "price": "$1,889.99",
+     "link": "",
+     "asin": "B0HJ8HV12M",
+     "cat": "沙发",
+     "brand": "石墨灰全铝",
+     "rank": 9,
+     "design": "超大深座 + 6 英寸厚垫，44 英寸火盆桌，单座承 450 磅，适合大露台。",
+     "sell": "",
+     "images": [
+      "https://m.media-amazon.com/images/I/81I4R3g2lkL._AC_SL1500_.jpg",
+      "https://m.media-amazon.com/images/I/71pqfFhuDeL._AC_SL1500_.jpg"
+     ]
+    }
+   ],
+   "count": 9,
+   "nChair": 3,
+   "nSofa": 6,
+   "nImg": 18,
+   "note": "今天 3 椅 + 6 沙发组，全部非编织：白 HDPE 折叠阿迪朗达克 2 把、深灰 Textilene 旋转摇椅 2 把、薄荷绿实木摇椅 1 把；沙发侧是石墨灰全铝 8 件带 4 张旋转椅、米垫全铝 6 件模块组、黑 HDPE 4 件、白 HDPE 摇椅 3 件、黑铝 10 件 11 座带双桌、石墨灰全铝 5 件带 44 英寸火盆。椅类榜前 30 仍被零重力、加热椅、Papasan 蛋椅与电动升降椅占满，沙发榜 60 条里藤编过半，均未收。"
+  },
   {
    "date": "2026-12-12",
    "items": [
