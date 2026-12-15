@@ -1,7 +1,167 @@
 {
- "generatedAt": "2026-12-14",
- "latest": "2026-12-14",
+ "generatedAt": "2026-12-15",
+ "latest": "2026-12-15",
  "days": [
+  {
+   "date": "2026-12-15",
+   "items": [
+    {
+     "text": "【椅】实木 360° 旋转摇椅 杉木实木框，三遍 PU 木漆；前后轻摇 + 360° 旋转，高背深座，承 500 磅，单人位。",
+     "price": "$188.99",
+     "link": "",
+     "asin": "B0HJ96C8LV",
+     "cat": "椅",
+     "brand": "实木",
+     "rank": 1,
+     "design": "杉木实木框，三遍 PU 木漆；前后轻摇 + 360° 旋转，高背深座，承 500 磅，单人位。",
+     "sell": "",
+     "images": [
+      "https://m.media-amazon.com/images/I/816feDAPlLL._AC_SL1500_.jpg",
+      "https://m.media-amazon.com/images/I/71nmyWxM2eL._AC_SL1500_.jpg"
+     ]
+    },
+    {
+     "text": "【椅】铝制 30 吋旋转吧椅 2 把 哑黑铝架配 2.4 吋灰垫，230g 原液染色布抗晒；整圈 360° 旋转，带扶手与圆脚踏，池畔吧台用。",
+     "price": "$293.99",
+     "link": "",
+     "asin": "B0HFR5B93P",
+     "cat": "椅",
+     "brand": "铝制",
+     "rank": 2,
+     "design": "哑黑铝架配 2.4 吋灰垫，230g 原液染色布抗晒；整圈 360° 旋转，带扶手与圆脚踏，池畔吧台用。",
+     "sell": "",
+     "images": [
+      "https://m.media-amazon.com/images/I/711QlEM1qHL._AC_SL1500_.jpg",
+      "https://m.media-amazon.com/images/I/81WU5nPcQyL._AC_SL1500_.jpg"
+     ]
+    },
+    {
+     "text": "【椅】石墨灰铝制模块扶手椅 加厚铝架 U 形脚防晃，高回弹垫带绑带防滑；扶手嵌木纹条，可与同系列拼 L 形，深座可半躺。",
+     "price": "$329.99",
+     "link": "",
+     "asin": "B0HVJ32L6L",
+     "cat": "椅",
+     "brand": "石墨灰铝制模块扶手椅",
+     "rank": 3,
+     "design": "加厚铝架 U 形脚防晃，高回弹垫带绑带防滑；扶手嵌木纹条，可与同系列拼 L 形，深座可半躺。",
+     "sell": "",
+     "images": [
+      "https://m.media-amazon.com/images/I/71DVU-8wWiL._AC_SL1500_.jpg",
+      "https://m.media-amazon.com/images/I/610WbNsB+pL._AC_SL1500_.jpg"
+     ]
+    },
+    {
+     "text": "【椅】HDPE 木纹餐椅 2 把（灰白拼色） HDPE 实心料防水防蛀不褪色，雨后即干；宽座弧背免上漆，灰白双色，餐区与门廊都能用。",
+     "price": "$203.99",
+     "link": "",
+     "asin": "B0HVYDS37D",
+     "cat": "椅",
+     "brand": "HDPE",
+     "rank": 4,
+     "design": "HDPE 实心料防水防蛀不褪色，雨后即干；宽座弧背免上漆，灰白双色，餐区与门廊都能用。",
+     "sell": "",
+     "images": [
+      "https://m.media-amazon.com/images/I/616GnaM0hQL._AC_SL1499_.jpg",
+      "https://m.media-amazon.com/images/I/61rbPjbO9mL._AC_SL1500_.jpg"
+     ]
+    },
+    {
+     "text": "【椅】HDPE 高背吧椅 2 把（白框灰面） 阿迪朗达克造型加高到吧台高度，扶手加宽；HDPE 全天候不裂，两把成套，组装简单。",
+     "price": "$519.99",
+     "link": "",
+     "asin": "B0HV2B2YPN",
+     "cat": "椅",
+     "brand": "HDPE",
+     "rank": 5,
+     "design": "阿迪朗达克造型加高到吧台高度，扶手加宽；HDPE 全天候不裂，两把成套，组装简单。",
+     "sell": "",
+     "images": [
+      "https://m.media-amazon.com/images/I/71dWY2E73xL._AC_SL1500_.jpg",
+      "https://m.media-amazon.com/images/I/612ySDEfP0L._AC_SL1500_.jpg"
+     ]
+    },
+    {
+     "text": "【沙发】金属 3 座 + 木纹茶几 铁铝混合架，铁管承重、铝扶手防锈；3.9 吋 28D 海绵垫配防水布，桌面仿木纹铝板耐热好擦。",
+     "price": "$399.99",
+     "link": "",
+     "asin": "B0HVNH8GJY",
+     "cat": "沙发",
+     "brand": "金属",
+     "rank": 6,
+     "design": "铁铝混合架，铁管承重、铝扶手防锈；3.9 吋 28D 海绵垫配防水布，桌面仿木纹铝板耐热好擦。",
+     "sell": "",
+     "images": [
+      "https://m.media-amazon.com/images/I/81HT+4vBU2L._AC_SL1500_.jpg",
+      "https://m.media-amazon.com/images/I/81v4qr-jlGL._AC_SL1500_.jpg"
+     ]
+    },
+    {
+     "text": "【沙发】铝制 6 座 L 形转角 单座 24.5 吋宽、27.5 吋深，Olefin 防水快干布；粉烤铝架，模块可换向，带配套茶几，分 4 箱发。",
+     "price": "$649.98",
+     "link": "",
+     "asin": "B0HCBJWYV2",
+     "cat": "沙发",
+     "brand": "铝制",
+     "rank": 7,
+     "design": "单座 24.5 吋宽、27.5 吋深，Olefin 防水快干布；粉烤铝架，模块可换向，带配套茶几，分 4 箱发。",
+     "sell": "",
+     "images": [
+      "https://m.media-amazon.com/images/I/91uTL-fxqoL._AC_SL1500_.jpg",
+      "https://m.media-amazon.com/images/I/81ySUNkT3oL._AC_SL1500_.jpg"
+     ]
+    },
+    {
+     "text": "【沙发】铝制 3 座（奶油垫） 一体无缝铝架不吱响，25.2 吋深座 + 105° 靠背，9 吋靠垫；平木扶手可放杯盘，单座承 350 磅。",
+     "price": "$399.99",
+     "link": "",
+     "asin": "B0HTQBJVY9",
+     "cat": "沙发",
+     "brand": "铝制",
+     "rank": 8,
+     "design": "一体无缝铝架不吱响，25.2 吋深座 + 105° 靠背，9 吋靠垫；平木扶手可放杯盘，单座承 350 磅。",
+     "sell": "",
+     "images": [
+      "https://m.media-amazon.com/images/I/71eObFvZ+SL._AC_SL1500_.jpg",
+      "https://m.media-amazon.com/images/I/7132aL4KwQL._AC_SL1500_.jpg"
+     ]
+    },
+    {
+     "text": "【沙发】相思木 L 形 4 件带茶几 左右两人位 + 转角拼成 89.5 吋见方 L 形，相思木实木架；3 坐垫 6 抱枕，两箱到家。",
+     "price": "$1,159.99",
+     "link": "",
+     "asin": "B0HNJVBCDS",
+     "cat": "沙发",
+     "brand": "相思木",
+     "rank": 9,
+     "design": "左右两人位 + 转角拼成 89.5 吋见方 L 形，相思木实木架；3 坐垫 6 抱枕，两箱到家。",
+     "sell": "",
+     "images": [
+      "https://m.media-amazon.com/images/I/713Hj8BHbDL._AC_SL1500_.jpg",
+      "https://m.media-amazon.com/images/I/914UaVSrWCL._AC_SL1500_.jpg"
+     ]
+    },
+    {
+     "text": "【沙发】铝制 3 件（3 座 + 2 旋转摇椅） 3 座沙发 + 2 张 360° 旋转轻摇椅，6 吋 28D 坐垫；粉烤铝架承 350 磅，木纹扶手点缀。",
+     "price": "$1,599.99",
+     "link": "",
+     "asin": "B0HTKH2MT2",
+     "cat": "沙发",
+     "brand": "铝制",
+     "rank": 10,
+     "design": "3 座沙发 + 2 张 360° 旋转轻摇椅，6 吋 28D 坐垫；粉烤铝架承 350 磅，木纹扶手点缀。",
+     "sell": "",
+     "images": [
+      "https://m.media-amazon.com/images/I/71kgCuEhNDL._AC_SL1500_.jpg",
+      "https://m.media-amazon.com/images/I/81bCGuwCagL._AC_SL1500_.jpg"
+     ]
+    }
+   ],
+   "count": 10,
+   "nChair": 5,
+   "nSofa": 5,
+   "nImg": 20,
+   "note": "今天按 5 椅 + 5 沙发组交付，全部非编织：实木 360° 旋转摇椅、铝制 30 吋旋转吧椅 2 把、石墨灰铝制模块扶手椅、HDPE 木纹餐椅 2 把（灰白拼色）、HDPE 高背吧椅 2 把；沙发侧是金属 3 座 + 木纹茶几、铝制 6 座 L 形转角、铝制 3 座奶油垫、相思木 L 形 4 件带茶几、铝制 3 件（3 座 + 2 旋转摇椅）。椅类榜前 30 约 20 条是零重力、加热椅、Papasan 蛋椅、电动升降椅与日光浴躺椅，沙发榜 60 条里藤编绳编占 30 余条；另按上架时间倒序补搜铝制与 HDPE 两组，全部为非编织材质。"
+  },
   {
    "date": "2026-12-14",
    "items": [
