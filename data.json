@@ -1,7 +1,167 @@
 {
- "generatedAt": "2026-12-16",
- "latest": "2026-12-16",
+ "generatedAt": "2026-12-17",
+ "latest": "2026-12-17",
  "days": [
+  {
+   "date": "2026-12-17",
+   "items": [
+    {
+     "text": "【椅】铸铝 5 件半圆吧台组（4 旋转吧椅） 75 吋半圆铸铝吧台桌带三层置物架（层高 14 吋），4 张 360° 旋转吧椅配厚坐垫与弧形扶手；铸铝粉烤防锈，一桌围坐 4 人。",
+     "price": "$1,999.99",
+     "link": "",
+     "asin": "B0HMVQM9XG",
+     "cat": "椅",
+     "brand": "铸铝",
+     "rank": 1,
+     "design": "75 吋半圆铸铝吧台桌带三层置物架（层高 14 吋），4 张 360° 旋转吧椅配厚坐垫与弧形扶手；铸铝粉烤防锈，一桌围坐 4 人。",
+     "sell": "",
+     "images": [
+      "https://m.media-amazon.com/images/I/71a5XL89NDL._AC_SL1500_.jpg",
+      "https://m.media-amazon.com/images/I/81hwwQbzLlL._AC_SL1500_.jpg"
+     ]
+    },
+    {
+     "text": "【椅】软包网布旋转餐椅 6 把（藏青） 高背波浪头枕加厚 Textilene 网布，360° 旋转带 15° 轻摇；钢架电泳加黑金粉烤，单椅承 400 磅，6 把成组。",
+     "price": "$769.99",
+     "link": "",
+     "asin": "B0HVKC5H7Y",
+     "cat": "椅",
+     "brand": "软包网布旋转餐椅",
+     "rank": 2,
+     "design": "高背波浪头枕加厚 Textilene 网布，360° 旋转带 15° 轻摇；钢架电泳加黑金粉烤，单椅承 400 磅，6 把成组。",
+     "sell": "",
+     "images": [
+      "https://m.media-amazon.com/images/I/81V+0Xp5mEL._AC_SL1500_.jpg",
+      "https://m.media-amazon.com/images/I/91fgo4vKkPL._AC_SL1500_.jpg"
+     ]
+    },
+    {
+     "text": "【椅】白铝架木纹条板餐椅 2 把 白色铝管架防锈轻便，座面与靠背用仿木条板，线条利落；2 把一套，露台、阳台餐区百搭。",
+     "price": "$692.44",
+     "link": "",
+     "asin": "B0HW7S9L5Z",
+     "cat": "椅",
+     "brand": "白铝架木纹条板餐椅",
+     "rank": 3,
+     "design": "白色铝管架防锈轻便，座面与靠背用仿木条板，线条利落；2 把一套，露台、阳台餐区百搭。",
+     "sell": "",
+     "images": [
+      "https://m.media-amazon.com/images/I/91R-YL8u-LL._AC_SL1500_.jpg",
+      "https://m.media-amazon.com/images/I/61it1jM+azL._AC_SL1500_.jpg"
+     ]
+    },
+    {
+     "text": "【椅】HDPE 高脚阿迪朗达克 2 把 + 吧台桌 + 9 呎伞 HDPE 实心料日晒雨淋不褪色、可自修复；2 张高脚阿迪朗达克（承 360 磅）带脚踏，配方形吧台桌与 9 呎双面通风遮阳伞（不含伞座）。",
+     "price": "$359.99",
+     "link": "",
+     "asin": "B0HFX2C52T",
+     "cat": "椅",
+     "brand": "HDPE",
+     "rank": 4,
+     "design": "HDPE 实心料日晒雨淋不褪色、可自修复；2 张高脚阿迪朗达克（承 360 磅）带脚踏，配方形吧台桌与 9 呎双面通风遮阳伞（不含伞座）。",
+     "sell": "",
+     "images": [
+      "https://m.media-amazon.com/images/I/81b0vK+PGjL._AC_SL1500_.jpg",
+      "https://m.media-amazon.com/images/I/710SNYxRA5L._AC_SL1500_.jpg"
+     ]
+    },
+    {
+     "text": "【椅】3 合 1 连体吧台两椅（黑架米色网布） 2 张吧椅与中置吧台连成一体，省空间，座高约 28.1 吋；Textilene 网布透气快干，台面预留 1.7 吋伞孔，适合小阳台。",
+     "price": "$149.99",
+     "link": "",
+     "asin": "B0HS431MSH",
+     "cat": "椅",
+     "brand": "3 合",
+     "rank": 5,
+     "design": "2 张吧椅与中置吧台连成一体，省空间，座高约 28.1 吋；Textilene 网布透气快干，台面预留 1.7 吋伞孔，适合小阳台。",
+     "sell": "",
+     "images": [
+      "https://m.media-amazon.com/images/I/81LH8iViFgL._AC_SL1500_.jpg",
+      "https://m.media-amazon.com/images/I/81pECiHc3DL._AC_SL1500_.jpg"
+     ]
+    },
+    {
+     "text": "【沙发】铝制 8 件（3 座 + 4 旋转摇椅 + 5.5 万 BTU 火盆桌） 3 座沙发 + 4 张 360° 旋转摇椅 + 5.5 万 BTU 丙烷火盆桌 + 2 张边几；合金座背架单座承 400 磅以上，5.1 吋高回弹厚垫，扶手做木纹饰面。",
+     "price": "$1,699.00",
+     "link": "",
+     "asin": "B0HQZC1C4F",
+     "cat": "沙发",
+     "brand": "铝制",
+     "rank": 6,
+     "design": "3 座沙发 + 4 张 360° 旋转摇椅 + 5.5 万 BTU 丙烷火盆桌 + 2 张边几；合金座背架单座承 400 磅以上，5.1 吋高回弹厚垫，扶手做木纹饰面。",
+     "sell": "",
+     "images": [
+      "https://m.media-amazon.com/images/I/91x3T0+h6AL._AC_SL1500_.jpg",
+      "https://m.media-amazon.com/images/I/81YG-iAkEkL._AC_SL1500_.jpg"
+     ]
+    },
+    {
+     "text": "【沙发】铝制 5 件 7 座（沙发 + 双人位 + 2 椅 + 茶几） 73 吋 3 座 + 50 吋双人位 + 2 张扶手椅 + 43×24 吋 WPC 木纹条板茶几，共 7 座；粉烤纯铝架单座承 300 磅，5 吋 Olefin 坐垫可拆洗。",
+     "price": "$1,445.02",
+     "link": "",
+     "asin": "B0HPL6GY1C",
+     "cat": "沙发",
+     "brand": "铝制",
+     "rank": 7,
+     "design": "73 吋 3 座 + 50 吋双人位 + 2 张扶手椅 + 43×24 吋 WPC 木纹条板茶几，共 7 座；粉烤纯铝架单座承 300 磅，5 吋 Olefin 坐垫可拆洗。",
+     "sell": "",
+     "images": [
+      "https://m.media-amazon.com/images/I/41yZOur4j1L._AC_SL1000_.jpg",
+      "https://m.media-amazon.com/images/I/61QyPQ8NGBL._AC_SL1000_.jpg"
+     ]
+    },
+    {
+     "text": "【沙发】金属 6 件带 5 万 BTU 火盆桌 3 座沙发 + 2 张旋转椅 + 2 个脚凳 + 二合一燃气火盆桌（50,000 BTU，盖板可作茶几）；Olefin Cushion-Pro 5.75 吋厚垫，单椅承 400 磅。",
+     "price": "$1,430.99",
+     "link": "",
+     "asin": "B0HK878W7X",
+     "cat": "沙发",
+     "brand": "金属",
+     "rank": 8,
+     "design": "3 座沙发 + 2 张旋转椅 + 2 个脚凳 + 二合一燃气火盆桌（50,000 BTU，盖板可作茶几）；Olefin Cushion-Pro 5.75 吋厚垫，单椅承 400 磅。",
+     "sell": "",
+     "images": [
+      "https://m.media-amazon.com/images/I/91lkJZSV2JL._AC_SL1500_.jpg",
+      "https://m.media-amazon.com/images/I/71MllnIEspL._AC_SL1500_.jpg"
+     ]
+    },
+    {
+     "text": "【沙发】铝制 6 件模块组（2 转角 + 4 中间位） 2 个转角位 + 4 个中间位可拼 L 形、U 形或一字形；配 6 组坐垫与背枕，阳极灰铝架轻便防锈，模块可随场地换位。",
+     "price": "$1,132.17",
+     "link": "",
+     "asin": "B0HQJN1Y4K",
+     "cat": "沙发",
+     "brand": "铝制",
+     "rank": 9,
+     "design": "2 个转角位 + 4 个中间位可拼 L 形、U 形或一字形；配 6 组坐垫与背枕，阳极灰铝架轻便防锈，模块可随场地换位。",
+     "sell": "",
+     "images": [
+      "https://m.media-amazon.com/images/I/713wGWBZoBL._AC_SL1024_.jpg",
+      "https://m.media-amazon.com/images/I/418iJTAFSGL._AC_SL1024_.jpg"
+     ]
+    },
+    {
+     "text": "【沙发】金合欢实木 7 件（L 形位 + 2 脚凳 + 茶几） 2 中间位 + 2 转角位 + 2 脚凳 + 1 张茶几，金合欢实木条板；含 12 只深灰／白布套坐背垫（座垫 2.4 吋、背垫 3.9 吋），可自由换形。",
+     "price": "$615.06",
+     "link": "",
+     "asin": "B0HVV5SBWT",
+     "cat": "沙发",
+     "brand": "金合欢实木",
+     "rank": 10,
+     "design": "2 中间位 + 2 转角位 + 2 脚凳 + 1 张茶几，金合欢实木条板；含 12 只深灰／白布套坐背垫（座垫 2.4 吋、背垫 3.9 吋），可自由换形。",
+     "sell": "",
+     "images": [
+      "https://m.media-amazon.com/images/I/61PYv+L4HGL._AC_SL1024_.jpg",
+      "https://m.media-amazon.com/images/I/41o9+BU8b0L._AC_SL1024_.jpg"
+     ]
+    }
+   ],
+   "count": 10,
+   "nChair": 5,
+   "nSofa": 5,
+   "nImg": 20,
+   "note": "今天按 5 椅 + 5 沙发组交付，全部非编织：铸铝 5 件半圆吧台组（4 旋转吧椅）、软包网布旋转餐椅 6 把（藏青）、白铝架木纹条板餐椅 2 把、HDPE 高脚阿迪朗达克 2 把 + 吧台桌 + 9 呎伞、3 合 1 连体吧台两椅；沙发侧是铝制 8 件（3 座 + 4 旋转摇椅 + 火盆桌）、铝制 5 件 7 座、金属 6 件带 5 万 BTU 火盆桌、铝制 6 件模块组、金合欢实木 7 件（L 形位 + 2 脚凳 + 茶几）。椅类榜前 30 仍被零重力、加热按摩、电动升降、Papasan 蛋椅与日光浴躺椅占据；标题不写藤编、正文写 handwoven PE rattan / wicker / braided rope 的单品逐条核正文后剔除；搜索页再按上架时间倒序补搜铝制 / 金属 / 实木多组补齐。"
+  },
   {
    "date": "2026-12-16",
    "items": [
